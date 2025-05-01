@@ -49,6 +49,8 @@ Raspberry Pi 5 will be master controller.
 Need to find microcontroller to be slave controller.
 
 Modules that GenOptic said they're using:
+
 [Nordic Semiconductors Bluetooth Low-Power Modules](https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh)
+
 [Nordic Semiconductors Github](https://github.com/NordicSemiconductor)
 
