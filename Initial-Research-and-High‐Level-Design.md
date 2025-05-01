@@ -35,6 +35,5 @@
     - We will need to discuss this.
 
 # 2. Local Variable Collection
-
 #### Solar panels and rechargeable battery
 -Options: Integrated solar and battery per unit (preferred) or mounted panels above the canopy 
