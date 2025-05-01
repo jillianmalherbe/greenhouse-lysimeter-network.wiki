@@ -18,8 +18,7 @@
 - It needs solar panels and a rechargeable battery, energy conservation is crucial.
 - The solar panel/ battery should be rigged way above the canopy on the support beams above, and a wire connecting down to each unit. It could be a 
   central charging station for 5 units or individual panels/ battery per unit.
-- The communication system Genoptic has proposed is: https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh
-- Adjust the sensors we need in these units
+- Adjust the sensors
     - Redesign container (replace PCB housing with new PCB space)
     - Load point sensor, confirm the one we have or test the new proposed system.
     - No CO2 sensor needed (moved to central weather station)
@@ -35,5 +34,6 @@
 - The communication system Genoptic has proposed is: https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh
     - We will need to discuss this.
 
-
+### Solar panels and rechargeable battery
+-Options: Integrated solar and battery per unit (preferred) or mounted panels above the canopy 
 
