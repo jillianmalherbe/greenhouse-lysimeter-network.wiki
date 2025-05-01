@@ -34,6 +34,5 @@
 - The communication system Genoptic has proposed is: https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh
     - We will need to discuss this.
 
-### Solar panels and rechargeable battery
--Options: Integrated solar and battery per unit (preferred) or mounted panels above the canopy 
+
 
