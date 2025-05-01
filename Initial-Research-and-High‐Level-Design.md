@@ -13,22 +13,21 @@
 - Find a way to connect multiple SDI-12 ports. OR MODBUS???
     - Here is a USB adapter I found: https://liudresllc.com/gadget/sdi-12-usb-adapter/#buy
 
-2. Design and build the peripheral lysimeter units to collect “local” variables and ensure it communicates with the central meteorological station. 
-    - This system needs an independent wireless PCB to connect its sensors and communicate with the central Rasp Pi.
-    - It needs solar panels and a rechargeable battery, energy conservation is crucial.
-    - The solar panel/ battery should be rigged way above the canopy on the support beams above, and a wire connecting down to each unit. It could be a 
-      central charging station for 5 units or individual panels/ battery per unit.
-    - The communication system Genoptic has proposed is: https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh
-    - Adjust the sensors we need in these units
-       - Redesign container (replace PCB housing with new PCB space)
-       - Load point sensor, confirm the one we have or test the new proposed system.
-       - No CO2 sensor needed (moved to central weather station)
-       - An extendable infrared sensor placed ~10-30cm above the canopy, looking down, depends on FOV.
-       - Air temperature + humidity inside the canopy
-       - Root zone temperature (remove soil moisture capacitor)
-       - Light sensor at canopy height: these are quite expensive for a uniform 400-700nm response. 
-    - Valve, replace, trap door type? Servo motor?
-    - PH and EC sensor if feasible 
+2. Design and build the peripheral lysimeter units to collect “local” variables and ensure it communicates with the central meteorological station. - - - This system needs an independent wireless PCB to connect its sensors and communicate with the central Rasp Pi.
+- It needs solar panels and a rechargeable battery, energy conservation is crucial.
+- The solar panel/ battery should be rigged way above the canopy on the support beams above, and a wire connecting down to each unit. It could be a 
+  central charging station for 5 units or individual panels/ battery per unit.
+- The communication system Genoptic has proposed is: https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh
+- Adjust the sensors we need in these units
+    - Redesign container (replace PCB housing with new PCB space)
+    - Load point sensor, confirm the one we have or test the new proposed system.
+    - No CO2 sensor needed (moved to central weather station)
+    - An extendable infrared sensor placed ~10-30cm above the canopy, looking down, depends on FOV.
+    - Air temperature + humidity inside the canopy
+    - Root zone temperature (remove soil moisture capacitor)
+    - Light sensor at canopy height: these are quite expensive for a uniform 400-700nm response. 
+- Valve, replace, trap door type? Servo motor?
+- PH and EC sensor if feasible 
 
 
 ### Wireless task
