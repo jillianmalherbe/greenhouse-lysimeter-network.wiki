@@ -1,4 +1,4 @@
-Project Objectives:
+# Project Objectives:
 
 1. Design and build the central meteorological station to collect “global” parameters and communicate with peripheral “local” multiple units. 
 - This system is the central brain with Rasp Pi. 
@@ -13,8 +13,9 @@ Project Objectives:
 - Find a way to connect multiple SDI-12 ports. OR MODBUS???
     - Here is a USB adapter I found: https://liudresllc.com/gadget/sdi-12-usb-adapter/#buy
 
-Wireless task
+### Wireless task
 - The communication system Genoptic has proposed is: https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh
     - We will need to discuss this.
+
 
 
