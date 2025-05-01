@@ -13,7 +13,8 @@
 - Find a way to connect multiple SDI-12 ports. OR MODBUS???
     - Here is a USB adapter I found: https://liudresllc.com/gadget/sdi-12-usb-adapter/#buy
 
-2. Design and build the peripheral lysimeter units to collect “local” variables and ensure it communicates with the central meteorological station. - - - This system needs an independent wireless PCB to connect its sensors and communicate with the central Rasp Pi.
+2. Design and build the peripheral lysimeter units to collect “local” variables and ensure it communicates with the central meteorological station. 
+- This system needs an independent wireless PCB to connect its sensors and communicate with the central Rasp Pi.
 - It needs solar panels and a rechargeable battery, energy conservation is crucial.
 - The solar panel/ battery should be rigged way above the canopy on the support beams above, and a wire connecting down to each unit. It could be a 
   central charging station for 5 units or individual panels/ battery per unit.
