@@ -37,3 +37,17 @@
 # 2. Local Variable Collection
 #### Solar panels and rechargeable battery
 -Options: Integrated solar and battery per unit (preferred) or mounted panels above the canopy 
+
+# 3. Resources
+[Wireless Sensor Network for Agriculture and Smart Greenhouse](https://www.instructables.com/Wireless-Sensor-Network-for-Agriculture-and-Smart-/)
+
+# 4. Notes
+To use system both indoors and outdoors, LoRa "Long Range" is the best option. Need to find module that's legal in Canada/North America.
+
+Raspberry Pi 5 will be master controller.
+
+Need to find microcontroller to be slave controller.
+
+Modules that GenOptic said they're using:
+[Nordic Semiconductors Bluetooth Low-Power Modules](https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh)
+
