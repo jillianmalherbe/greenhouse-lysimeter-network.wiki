@@ -1,4 +1,4 @@
-# Project Objectives:
+# 0. Project Objectives:
 
 1. Design and build the central meteorological station to collect “global” parameters and communicate with peripheral “local” multiple units. 
 - This system is the central brain with Rasp Pi. 
