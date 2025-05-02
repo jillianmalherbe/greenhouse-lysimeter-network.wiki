@@ -75,7 +75,7 @@ PDK: Process Design Kit: a set of files used within the semiconductor industry t
 
 # Global High-Level Design
 
-
+![High-Level Global Block Diagram](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/global.png)
 
 
 
