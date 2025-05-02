@@ -54,5 +54,7 @@ Modules that GenOptic said they're using:
 
 [Nordic Semiconductors Github](https://github.com/NordicSemiconductor)
 
-[Nordic Website for nRF52 Series](https://docs.nordicsemi.com/category/nrf-52-series)
+Nordic nRF52832 should be capable enough for the local modules.
+
+[Nordic nRF52832](https://docs.nordicsemi.com/category/nRF52832-category)
 
