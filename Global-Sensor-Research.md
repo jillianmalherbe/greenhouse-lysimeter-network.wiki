@@ -35,6 +35,18 @@ This is the "weather station" of the system. It also compiles the data received 
 
 * [StellarNet Inc GREEN-Wave Low Cost Spectrometer](https://www.stellarnet.us/spectrometers/green-wave-low-cost-spectrometers/)
 * [Spectrometer Python Application Driver for Windows, Linux, RasPi, Mac, etc](https://www.stellarnet.us/software/spectrometer-python-application-driver/)
-
-
+* Power and communication through USB-2
+* Base price: $2,300 (cheapest model they have)
+    * Meant for teaching and educational labs
+    * Cheapest model they have
+* Several GREEN-Wave models
+    * Varying in wavelength range
+    * VIS (Visible Imaging Sensor) model has the broadest range (350nm-1150nm)
+* Current draw: < 100 mA via USB port
+* Input Voltage: 5V
+* SpectraWiz®
+    * Special Windows driver included with purchase
+    * Accurately measure wavelength emissions, reflectance, transmission, absorption, concentrations, and absolute intensities
+* Python driver
+    * Maybe also C# driver?
 
