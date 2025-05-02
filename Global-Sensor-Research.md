@@ -10,10 +10,19 @@ This is the "weather station" of the system. It also compiles the data received 
 * Operating Voltage: 12V
 * Comes in two different models:
     * SN-500: SDI-12
+        * 4 Wires
+        * Uses command system
     * SN-522: Modbus
+        * UART
+        * 6 wires
+        * Can switch between RS-232 and RS-485
+        * Uses register system
 * Current Draw: 
     * Heaters on, communication on: 63 mA
     * Heaters off, communication on: 1.5 mA
+* Apogee makes cables too
+    * Ruggedized M8 connectors are rated IP68, made of corrosion-resistant marine-grade stainless-steel, and designed for extended use in harsh environmental conditions. 
+
 
 
 
