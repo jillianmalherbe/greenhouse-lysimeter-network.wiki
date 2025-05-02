@@ -22,6 +22,8 @@ This is the "weather station" of the system. It also compiles the data received 
     * Heaters off, communication on: 1.5 mA
 * Apogee makes cables too
     * Ruggedized M8 connectors are rated IP68, made of corrosion-resistant marine-grade stainless-steel, and designed for extended use in harsh environmental conditions. 
+* Might need additional circuitry for UART
+    * https://www.pishop.ca/product/serial-hat-rs232/
 
 
 
