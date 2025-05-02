@@ -42,6 +42,9 @@
 [Wireless Sensor Network for Agriculture and Smart Greenhouse](https://www.instructables.com/Wireless-Sensor-Network-for-Agriculture-and-Smart-/)
 
 # 4. Notes
+
+## Using Nordic nRF52832 for Bluetooth Mesh Network
+
 To use system both indoors and outdoors, LoRa "Long Range" is the best option. Need to find module that's legal in Canada/North America.
 
 Raspberry Pi 5 will be master controller.
@@ -64,5 +67,6 @@ SDK: Software Development Kit
 
 PDK: Process Design Kit: a set of files used within the semiconductor industry to model a fabrication process for the design tools used to design an integrated circuit.
 
+[Tutorial:  Developing Bluetooth mesh products: Introduction](https://www.youtube.com/watch?v=Jt2ui22fBjM&t=947s&ab_channel=NordicSemiconductor)
 
 
