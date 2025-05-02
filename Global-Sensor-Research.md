@@ -50,3 +50,5 @@ This is the "weather station" of the system. It also compiles the data received 
 * Python driver
     * Maybe also C# driver?
 
+# Temperature, Humidity, 
+
