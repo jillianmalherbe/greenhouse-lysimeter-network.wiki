@@ -8,6 +8,11 @@ This is the "weather station" of the system. It also compiles the data received 
 **Net Radiometer:** Measures the difference between [downward/incoming](https://en.wikipedia.org/wiki/Solar_irradiance) and [upward/outgoing radiation](https://en.wikipedia.org/wiki/Outgoing_longwave_radiation) from Earth
 
 * Operating Voltage: 12V
+* Can measure multiple datapoints: 
+    * calibrated short/longwave up/down output in Watts
+    * net short/longwave in Watts
+    * calibrated short/longwave up/down output in mV
+    * longwave up/down Temperature
 * Comes in two different models:
     * SN-500: SDI-12
         * 4 Wires
