@@ -60,3 +60,9 @@ Nordic nRF52832 should be capable enough for the local modules.
 
 This chip has a development board that is currently available on Digikey. There is a lot of documentation for getting started in the link above.
 
+SDK: Software Development Kit
+
+PDK: Process Design Kit: a set of files used within the semiconductor industry to model a fabrication process for the design tools used to design an integrated circuit.
+
+
+
