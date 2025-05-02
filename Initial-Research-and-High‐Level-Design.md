@@ -58,3 +58,5 @@ Nordic nRF52832 should be capable enough for the local modules.
 
 [Nordic nRF52832](https://docs.nordicsemi.com/category/nRF52832-category)
 
+This chip has a development board that is currently available on Digikey. There is a lot of documentation for getting started in the link above.
+
