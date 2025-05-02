@@ -31,8 +31,10 @@ This is the "weather station" of the system. It also compiles the data received 
 * Might need additional circuitry for UART
     * https://www.pishop.ca/product/serial-hat-rs232/
 
+# Spectrometer
 
-
+* [StellarNet Inc GREEN-Wave Low Cost Spectrometer](https://www.stellarnet.us/spectrometers/green-wave-low-cost-spectrometers/)
+* [Spectrometer Python Application Driver for Windows, Linux, RasPi, Mac, etc](https://www.stellarnet.us/software/spectrometer-python-application-driver/)
 
 
 
