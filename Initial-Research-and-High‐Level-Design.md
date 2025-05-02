@@ -73,5 +73,9 @@ PDK: Process Design Kit: a set of files used within the semiconductor industry t
 
 [nRF52832-Beacon-Mesh Matteo's Github](https://github.com/MatteoOrlandini/nRF52832-Beacon-Mesh/tree/master)
 
+# Global High-Level Design
+
+
+
 
 
