@@ -17,6 +17,7 @@ This is the "weather station" of the system. It also compiles the data received 
         * 6 wires
         * Can switch between RS-232 and RS-485
         * Uses register system
+    * There are guides for both serial protocols on the Apogee Website
 * Current Draw: 
     * Heaters on, communication on: 63 mA
     * Heaters off, communication on: 1.5 mA
@@ -24,6 +25,7 @@ This is the "weather station" of the system. It also compiles the data received 
     * Ruggedized M8 connectors are rated IP68, made of corrosion-resistant marine-grade stainless-steel, and designed for extended use in harsh environmental conditions. 
 * Might need additional circuitry for UART
     * https://www.pishop.ca/product/serial-hat-rs232/
+
 
 
 
