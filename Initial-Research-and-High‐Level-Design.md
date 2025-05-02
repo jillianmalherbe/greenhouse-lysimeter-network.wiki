@@ -71,5 +71,7 @@ PDK: Process Design Kit: a set of files used within the semiconductor industry t
 
 [Using Raspberry Pi 3 On-Board Bluetooth for Communication](https://www.electronicwings.com/raspberry-pi/using-raspberry-pi-3-on-board-bluetooth-for-communication)
 
+[nRF52832-Beacon-Mesh Matteo's Github](https://github.com/MatteoOrlandini/nRF52832-Beacon-Mesh/tree/master)
+
 
 
