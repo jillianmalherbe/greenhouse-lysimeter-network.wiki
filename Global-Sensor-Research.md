@@ -50,5 +50,32 @@ This is the "weather station" of the system. It also compiles the data received 
 * Python driver
     * Maybe also C# driver?
 
-# Temperature, Humidity, 
+# CO2
+
+[Adafruit sensor module](https://www.mouser.ca/ProductDetail/Adafruit/4867?qs=pBJMDPsKWf0ru2aWSWVb%2FA%3D%3D)
+
+Sensor used in the capstone project that measures:
+
+* CO2
+* Temperature
+* Humidity 
+
+The CO2 measurements were not super accurate
+
+* need to look into alternative sensors
+
+
+# Temperature, Humidity, Atmospheric Pressure
+
+* Could possibly use the Adafruit sensor module
+* Need to check if it can measure air pressure
+* Sensor must be placed under a radiation shield
+* Many different price points, get Teles to choose one that's appropriate
+
+
+# SDI-12 to USB Adapter
+
+* https://liudresllc.com/gadget/sdi-12-usb-adapter/#buy
+* Uses python code to get data from SDI-12 sensors through USB
+
 
