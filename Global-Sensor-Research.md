@@ -68,6 +68,8 @@ There are five types of anemometers:
 * **Sonic Anemometer:** use ultrasonic sound waves to measure wind speed and direction. They consist of multiple pairs of transducers arranged in different configurations. By measuring the time it takes for sound waves to travel between transducers, wind speed and direction can be determined
 * **Pilot Tube Anemometer:** measures the velocity of a fluid (air or gas) by using a small tube facing into the flow. The pressure difference between the stagnation point (facing the flow) and the static pressure is used to calculate the fluid velocity
 
+[Information here](https://www.rikasensor.com/wind-sensor.html)
+
 Pros and cons of each:
 | **Type**     | **Pros**                                           | **Cons**                                                     |
 |--------------|----------------------------------------------------|--------------------------------------------------------------|
