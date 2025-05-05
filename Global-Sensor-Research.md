@@ -70,6 +70,7 @@ This is the "weather station" of the system. It also compiles the data received 
 * Several GREEN-Wave models
     * Varying in wavelength range
     * VIS (Visible Imaging Sensor) model has the broadest range (350nm-1150nm)
+* UV or UVN (wide range) models you must upgrade to the BLUE-Wave series
 * Current draw: < 100 mA via USB port
 * Input Voltage: 5V
 * SpectraWiz®
