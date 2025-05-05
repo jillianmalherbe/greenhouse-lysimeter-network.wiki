@@ -31,6 +31,34 @@ This is the "weather station" of the system. It also compiles the data received 
 * Might need additional circuitry for UART
     * https://www.pishop.ca/product/serial-hat-rs232/
 
+## SDI-12 VS MODBUS
+| Feature                        | SDI-12                                       | Modbus                                  |
+|-------------------------------|----------------------------------------------|-----------------------------------------|
+| **Type**                      | Serial, ASCII-based                          | Serial (RTU/ASCII) & TCP/IP             |
+| **Speed**                     | Very low (~1200 baud)                        | Higher (typically 9600–115200 baud)     |
+| **Power Consumption**         | Very low (ideal for battery-powered sensors) | Moderate                                |
+| **Wiring Complexity**         | Simple 3-wire (Data, Power, Ground)          | Varies (RS-485 requires more setup)     |
+| **Network Topology**         | One master, multiple sensors (up to 10+)     | Multi-master (depending on version)     |
+| **Message Structure**         | Simple, fixed-length commands                | Flexible, more complex structure        |
+| **Data Format**               | ASCII only                                   | Binary (RTU) or ASCII (less common)     |
+| **Sensor Support**            | Designed for environmental sensors           | Broad industrial device support         |
+| **Error Checking**            | Limited (checksum)                           | CRC/Checksum                            |
+| **Scalability**               | Limited                                      | Highly scalable                         |
+| **Ease of Integration**       | Easy for low-power environmental systems     | Broad support in industrial systems     |
+| **Real-Time Capability**      | Poor (due to slow speed)                     | Good (faster polling)                   |
+| **Standards & Documentation** | Open, less extensive                         | Well-documented, widely supported       |
+
+Main differences:
+* SDI-12 for low-power, battery-operated environmental sensors, like in remote weather stations or agricultural monitoring. Probably simpler, can be used out of the box.
+* Modbus for higher speed, more robust error handling, or you're working in industrial environments with PLCs and SCADA systems. More complex because it requires managing registers.
+
+PLCs: Programmable Logic Controller
+* Industrial computer for automation of electromechanical processes
+
+SCADA: Supervisory Control and Data Acquisition
+* System for monitoring and controlling industrial processes remotely
+
+
 # Spectrometer
 
 * [StellarNet Inc GREEN-Wave Low Cost Spectrometer](https://www.stellarnet.us/spectrometers/green-wave-low-cost-spectrometers/)
