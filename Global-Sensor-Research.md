@@ -58,6 +58,47 @@ This is the "weather station" of the system. It also compiles the data received 
 **SCADA:** Supervisory Control and Data Acquisition
 * System for monitoring and controlling industrial processes remotely
 
+# Anemometer
+Wind sensor. Some can also measure wind direction.
+
+There are five types of anemometers:
+* **Cup Anemometer:** consists of three or four cups mounted on horizontal arms that rotate with the wind. The rotation speed is directly proportional to the wind speed, allowing for accurate measurement
+* **Vane Anemometer:** measures both wind speed and direction. It has a vertical rod with a freely rotating vane at one end. The vane aligns itself with the wind direction, while the speed is measured using a separate sensor
+* **Hot-wire Anemometer:** uses a heated wire or filament to measure wind speed. As the air flows over the wire, it cools it down, and the cooling effect is used to determine the wind speed. Hot wire anemometers are often used in research and industrial applications
+* **Sonic Anemometer:** use ultrasonic sound waves to measure wind speed and direction. They consist of multiple pairs of transducers arranged in different configurations. By measuring the time it takes for sound waves to travel between transducers, wind speed and direction can be determined
+* **Pilot Tube Anemometer:** measures the velocity of a fluid (air or gas) by using a small tube facing into the flow. The pressure difference between the stagnation point (facing the flow) and the static pressure is used to calculate the fluid velocity
+
+Pros and cons of each:
+| **Type**         | **Pros**                                                                 | **Cons**                                                                 |
+|------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| **Vane**         | - Measures both speed and direction                                       |
+|                  | - Accurate at low-to-moderate wind speeds                                 |
+|                  | - Durable and weather-resistant                                           |
+|                  | - Moderate cost and power consumption                                     | - Mechanical parts may wear over time                                   |
+|                  |                                                                           | - Needs to be aligned properly for accurate direction readings          |
+| **Cup**          | - Simple and robust design                                                |
+|                  | - Cost-effective                                                          |
+|                  | - No need for directional alignment                                       | - Only measures wind speed (no direction)                              |
+|                  |                                                                           | - Less accurate at very low wind speeds                                |
+| **Hot-Wire**     | - Highly sensitive and accurate at low wind speeds                        |
+|                  | - Compact and lightweight                                                 | - Fragile; sensitive to dust and humidity                              |
+|                  |                                                                           | - Requires frequent calibration                                         |
+|                  |                                                                           | - Higher power consumption                                              |
+| **Sonic**        | - No moving parts (very low maintenance)                                  |
+|                  | - Measures speed and direction, including turbulence and vertical flows   |
+|                  | - High accuracy and fast response time                                    | - Expensive                                                             |
+|                  |                                                                           | - Can be affected by environmental noise or obstructions               |
+|                  |                                                                           | - Overkill for basic airflow monitoring in a greenhouse                 |
+
+
+### RK120-07 Mini Ultrasonic Anemometer
+* https://www.rikasensor.com/rk120-07-ultrasonic-wind-speed-direction-sensor.html
+* Ultrasonic Wind Speed Direction Sensor
+* Range: 0-40m/s
+* Resolution: 0.1m/s
+* Input voltage: 12-24VDC
+* Power Consumption: 0.2W
+
 
 # Spectrometer
 
