@@ -19,6 +19,8 @@
 
 [How to Craft a Raspberry Pi 5 BLE Central Device](https://www.designnews.com/electronics/how-to-craft-a-raspberry-pi-5-ble-central-device)
 
+[Bluetooth Interface on Raspberry Pi](https://www.sunfounder.com/blogs/news/mastering-raspberry-pi-bluetooth-a-comprehensive-guide-to-setup-use-cases-and-troubleshooting?srsltid=AfmBOop9wqDl3eFwYpcm9O8ATDB2_JBee90ZtnbbnGRW6NWxTxTcRTxC)
+
 ### Resources
 * [Tutorial:  Developing Bluetooth mesh products: Introduction](https://www.youtube.com/watch?v=Jt2ui22fBjM&t=947s&ab_channel=NordicSemiconductor)
 * [Using Raspberry Pi 3 On-Board Bluetooth for Communication](https://www.electronicwings.com/raspberry-pi/using-raspberry-pi-3-on-board-bluetooth-for-communication)
