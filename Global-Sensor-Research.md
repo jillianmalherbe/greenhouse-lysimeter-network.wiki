@@ -66,9 +66,9 @@ The CO2 measurements were not super accurate
 
 * Need to look into alternative sensors
 
-## Adafruit SCD-41 - True CO2 Temperature and Humidity Sensor
+### Adafruit SCD-41 - True CO2 Temperature and Humidity Sensor
 * https://www.adafruit.com/product/5190#description
-* CO2 + Humidity Sensor
+* CO2 + Humidity Sensor + Temperature
 * CO2 PPM (parts-per-million) composition of ambient air
 * [Unlike the SGP30, this sensor isn't approximating it from VOC gas concentration](https://www.adafruit.com/product/3709) - it really is measuring the CO2 concentration
 * Perfect for environmental sensing, scientific experiments, air quality and ventilation studies
@@ -84,6 +84,16 @@ The CO2 measurements were not super accurate
 * Sensor must be placed under a radiation shield
     * Many different price points, get Teles to choose one that's appropriate
 
+### Adafruit LPS28 (LPS28DFW) Pressure Sensor
+* https://www.adafruit.com/product/6067
+    * Absolute pressure accuracy: 0.5 hPa
+    * Low pressure sensor noise: 0.32 Pa
+
+### Adafruit BME688 - Temperature, Humidity, Pressure and Gas Sensor
+* https://www.adafruit.com/product/5046
+* humidity with ±3% accuracy, barometric pressure with ±1 hPa absolute accuracy, and temperature with ±1.0°C accuracy
+* volatile organic compounds (VOC) in the air
+    * detect gasses & alcohols such as Ethanol, Alcohol, and Carbon Monoxide, and perform air quality measurements
 
 # SDI-12 to USB Adapter
 
