@@ -48,14 +48,14 @@ This is the "weather station" of the system. It also compiles the data received 
 | **Real-Time Capability**      | Poor (due to slow speed)                     | Good (faster polling)                   |
 | **Standards & Documentation** | Open, less extensive                         | Well-documented, widely supported       |
 
-Main differences:
+**Main differences:**
 * SDI-12 for low-power, battery-operated environmental sensors, like in remote weather stations or agricultural monitoring. Probably simpler, can be used out of the box.
 * Modbus for higher speed, more robust error handling, or you're working in industrial environments with PLCs and SCADA systems. More complex because it requires managing registers.
 
-PLCs: Programmable Logic Controller
+**PLCs:** Programmable Logic Controller
 * Industrial computer for automation of electromechanical processes
 
-SCADA: Supervisory Control and Data Acquisition
+**SCADA:** Supervisory Control and Data Acquisition
 * System for monitoring and controlling industrial processes remotely
 
 
