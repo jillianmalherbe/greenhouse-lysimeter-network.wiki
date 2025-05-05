@@ -66,6 +66,12 @@ The CO2 measurements were not super accurate
 
 * Need to look into alternative sensors
 
+## Adafruit SCD-41 - True CO2 Temperature and Humidity Sensor
+* CO2 PPM (parts-per-million) composition of ambient air
+* [Unlike the SGP30, this sensor isn't approximating it from VOC gas concentration](https://www.adafruit.com/product/3709) - it really is measuring the CO2 concentration
+* Perfect for environmental sensing, scientific experiments, air quality and ventilation studies
+* Range of 400~5000 ppm with an accuracy of ±(40 ppm + 5% of reading)
+
 
 # Temperature, Humidity, Atmospheric Pressure
 
