@@ -49,6 +49,8 @@ This is the "weather station" of the system. It also compiles the data received 
     * Accurately measure wavelength emissions, reflectance, transmission, absorption, concentrations, and absolute intensities
 * Python driver
     * Maybe also C# driver?
+    * Provided by the company
+* [Code to make it a spectrophotometer](https://github.com/acpo/PiSpec20_stellarnet/tree/main)
 
 # CO2
 
@@ -62,7 +64,7 @@ Sensor used in the capstone project that measures:
 
 The CO2 measurements were not super accurate
 
-* need to look into alternative sensors
+* Need to look into alternative sensors
 
 
 # Temperature, Humidity, Atmospheric Pressure
