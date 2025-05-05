@@ -1,29 +1,20 @@
 ## Using Nordic nRF52832 for Bluetooth Mesh Network
 
-To use system both indoors and outdoors, LoRa "Long Range" is the best option. Need to find module that's legal in Canada/North America.
+* To use system both indoors and outdoors, LoRa "Long Range" is the best option. Need to find module that's legal in Canada/North America.
+* Raspberry Pi 5 will be master controller.
+    * Need to find microcontroller to be slave controller.
+* Modules that GenOptic said they're using:
+    * [Nordic Semiconductors Bluetooth Low-Power Modules](https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh)
+    * [Nordic Semiconductors Github](https://github.com/NordicSemiconductor)
+* Nordic nRF52832 should be capable enough for the local modules.
+    * [Nordic nRF52832](https://docs.nordicsemi.com/category/nRF52832-category)
+    * This chip has a development board that is currently available on Digikey. There is a lot of documentation for getting started in the link above.
 
-Raspberry Pi 5 will be master controller.
+**SDK:** Software Development Kit
 
-Need to find microcontroller to be slave controller.
+**PDK:** Process Design Kit: a set of files used within the semiconductor industry to model a fabrication process for the design tools used to design an integrated circuit.
 
-Modules that GenOptic said they're using:
-
-[Nordic Semiconductors Bluetooth Low-Power Modules](https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh)
-
-[Nordic Semiconductors Github](https://github.com/NordicSemiconductor)
-
-Nordic nRF52832 should be capable enough for the local modules.
-
-[Nordic nRF52832](https://docs.nordicsemi.com/category/nRF52832-category)
-
-This chip has a development board that is currently available on Digikey. There is a lot of documentation for getting started in the link above.
-
-SDK: Software Development Kit
-
-PDK: Process Design Kit: a set of files used within the semiconductor industry to model a fabrication process for the design tools used to design an integrated circuit.
-
-[Tutorial:  Developing Bluetooth mesh products: Introduction](https://www.youtube.com/watch?v=Jt2ui22fBjM&t=947s&ab_channel=NordicSemiconductor)
-
-[Using Raspberry Pi 3 On-Board Bluetooth for Communication](https://www.electronicwings.com/raspberry-pi/using-raspberry-pi-3-on-board-bluetooth-for-communication)
-
-[nRF52832-Beacon-Mesh Matteo's Github](https://github.com/MatteoOrlandini/nRF52832-Beacon-Mesh/tree/master)
+### Resources
+* [Tutorial:  Developing Bluetooth mesh products: Introduction](https://www.youtube.com/watch?v=Jt2ui22fBjM&t=947s&ab_channel=NordicSemiconductor)
+* [Using Raspberry Pi 3 On-Board Bluetooth for Communication](https://www.electronicwings.com/raspberry-pi/using-raspberry-pi-3-on-board-bluetooth-for-communication)
+* [nRF52832-Beacon-Mesh Matteo's Github](https://github.com/MatteoOrlandini/nRF52832-Beacon-Mesh/tree/master)
