@@ -69,30 +69,25 @@ There are five types of anemometers:
 * **Pilot Tube Anemometer:** measures the velocity of a fluid (air or gas) by using a small tube facing into the flow. The pressure difference between the stagnation point (facing the flow) and the static pressure is used to calculate the fluid velocity
 
 Pros and cons of each:
-| **Type**         | **Pros**                                                                 | **Cons**                                                                 |
-|------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| **Vane**         | - Measures both speed and direction                                       |
-|                  | - Accurate at low-to-moderate wind speeds                                 |
-|                  | - Durable and weather-resistant                                           |
-|                  | - Moderate cost and power consumption                                     | - Mechanical parts may wear over time                                   |
-|                  |                                                                           | - Needs to be aligned properly for accurate direction readings          |
-| **Cup**          | - Simple and robust design                                                |
-|                  | - Cost-effective                                                          |
-|                  | - No need for directional alignment                                       | - Only measures wind speed (no direction)                              |
-|                  |                                                                           | - Less accurate at very low wind speeds                                |
-| **Hot-Wire**     | - Highly sensitive and accurate at low wind speeds                        |
-|                  | - Compact and lightweight                                                 | - Fragile; sensitive to dust and humidity                              |
-|                  |                                                                           | - Requires frequent calibration                                         |
-|                  |                                                                           | - Higher power consumption                                              |
-| **Sonic**        | - No moving parts (very low maintenance)                                  |
-|                  | - Measures speed and direction, including turbulence and vertical flows   |
-|                  | - High accuracy and fast response time                                    | - Expensive                                                             |
-|                  |                                                                           | - Can be affected by environmental noise or obstructions               |
-|                  |                                                                           | - Overkill for basic airflow monitoring in a greenhouse                 |
-| **Pitot Tube**   | - Simple design with no moving parts                                      |
-|                  | - Suitable for measuring airflow in ducts or pressurized systems          | - Requires constant airflow (not ambient wind)                         |
-|                  |                                                                           | - Not suitable for low-speed or open-air environments like greenhouses |
-|                  |                                                                           | - Requires differential pressure sensor for operation                   |
+| **Type**     | **Pros**                                           | **Cons**                                                     |
+|--------------|----------------------------------------------------|--------------------------------------------------------------|
+| **Vane**     | Measures both speed and direction                  | Mechanical parts may wear over time                          |
+|              | Accurate at low-to-moderate wind speeds            | Needs proper alignment for accurate direction readings       |
+|              | Durable and weather-resistant                      |                                                              |
+|              | Moderate cost and power consumption                |                                                              |
+| **Cup**      | Simple and robust design                           | Only measures wind speed (no direction)                      |
+|              | Cost-effective                                     | Less accurate at very low wind speeds                        |
+|              | No need for directional alignment                  |                                                              |
+| **Hot-Wire** | Highly sensitive and accurate at low wind speeds   | Fragile; sensitive to dust and humidity                      |
+|              | Compact and lightweight                            | Requires frequent calibration                                |
+|              |                                                    | Higher power consumption                                     |
+| **Sonic**    | No moving parts (low maintenance)                  | Expensive                                                    |
+|              | Measures speed, direction, and turbulence          | Sensitive to environmental noise or obstructions             |
+|              | High accuracy and fast response                    | Overkill for basic greenhouse airflow needs                  |
+| **Pitot**    | Simple, no moving parts                            | Requires constant and ducted airflow                         |
+|              | Good for pressurized or ducted systems             | Not suitable for low-speed, ambient greenhouse air           |
+|              |                                                    | Needs differential pressure sensor to operate                |
+
 
 
 ### RK120-07 Mini Ultrasonic Anemometer
