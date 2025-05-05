@@ -70,9 +70,11 @@ The CO2 measurements were not super accurate
 # Temperature, Humidity, Atmospheric Pressure
 
 * Could possibly use the Adafruit sensor module
-* Need to check if it can measure air pressure
+* [Temp, Humidity & Pressure Module](https://www.mouser.ca/ProductDetail/M5Stack/U001-D?qs=P%2FxahI%252BVehl72q34pXVA2w%3D%3D)
+    * Two chips: SHT40+BMP280
+    * The SHT40 (Humidty and Temp) sensor did not work on the sensor purchased during capstone
 * Sensor must be placed under a radiation shield
-* Many different price points, get Teles to choose one that's appropriate
+    * Many different price points, get Teles to choose one that's appropriate
 
 
 # SDI-12 to USB Adapter
