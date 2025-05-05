@@ -1,9 +1,8 @@
-## Using Nordic nRF52832 for Bluetooth Mesh Network
+## Nordic nRF52832 for Bluetooth Mesh Network
 
-* To use system both indoors and outdoors, LoRa "Long Range" is the best option. Need to find module that's legal in Canada/North America.
-* Raspberry Pi 5 will be master controller.
+* To use system both indoors and outdoors, LoRa "Long Range" is the best option. Bluetooth can be used for network
     * Need to find microcontroller to be slave controller.
-* Modules that GenOptic said they're using:
+* Chips that GenOptic said they're using:
     * [Nordic Semiconductors Bluetooth Low-Power Modules](https://www.digikey.ca/en/product-highlight/n/nordic-semi/nordic-ble-mesh)
     * [Nordic Semiconductors Github](https://github.com/NordicSemiconductor)
 * Nordic nRF52832 should be capable enough for the local modules.
