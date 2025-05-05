@@ -89,6 +89,10 @@ Pros and cons of each:
 |                  | - High accuracy and fast response time                                    | - Expensive                                                             |
 |                  |                                                                           | - Can be affected by environmental noise or obstructions               |
 |                  |                                                                           | - Overkill for basic airflow monitoring in a greenhouse                 |
+| **Pitot Tube**   | - Simple design with no moving parts                                      |
+|                  | - Suitable for measuring airflow in ducts or pressurized systems          | - Requires constant airflow (not ambient wind)                         |
+|                  |                                                                           | - Not suitable for low-speed or open-air environments like greenhouses |
+|                  |                                                                           | - Requires differential pressure sensor for operation                   |
 
 
 ### RK120-07 Mini Ultrasonic Anemometer
