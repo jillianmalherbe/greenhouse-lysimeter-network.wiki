@@ -14,6 +14,11 @@
 
 **PDK:** Process Design Kit: a set of files used within the semiconductor industry to model a fabrication process for the design tools used to design an integrated circuit.
 
+## BLE Networks
+**BLE:** Bluetooth Low Energy
+
+[How to Craft a Raspberry Pi 5 BLE Central Device](https://www.designnews.com/electronics/how-to-craft-a-raspberry-pi-5-ble-central-device)
+
 ### Resources
 * [Tutorial:  Developing Bluetooth mesh products: Introduction](https://www.youtube.com/watch?v=Jt2ui22fBjM&t=947s&ab_channel=NordicSemiconductor)
 * [Using Raspberry Pi 3 On-Board Bluetooth for Communication](https://www.electronicwings.com/raspberry-pi/using-raspberry-pi-3-on-board-bluetooth-for-communication)
