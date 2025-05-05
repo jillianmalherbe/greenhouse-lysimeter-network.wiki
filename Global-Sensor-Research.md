@@ -90,7 +90,10 @@ Pros and cons of each:
 |              | Good for pressurized or ducted systems             | Not suitable for low-speed, ambient greenhouse air           |
 |              |                                                    | Needs differential pressure sensor to operate                |
 
-
+Vane Anemometer would be best suited for the project because:
+* can handle high humidity, dust, and fluctuating temperatures better than hot-wire sensors
+* responds well to directional airflow
+* inexpensive and does not require frequent calibration
 
 ### RK120-07 Mini Ultrasonic Anemometer
 * https://www.rikasensor.com/rk120-07-ultrasonic-wind-speed-direction-sensor.html
