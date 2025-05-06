@@ -58,6 +58,12 @@ This is the "weather station" of the system. It also compiles the data received 
 **SCADA:** Supervisory Control and Data Acquisition
 * System for monitoring and controlling industrial processes remotely
 
+### Net Radiometer Mounting Fixture
+
+* [AM-501 Rod-based Mounting Fixture](https://www.apogeeinstruments.com/am-501-rod-based-mounting-fixture/)
+* Net Radiometer comes with rod
+* Sensor rod can be mounted in three 90-degree positions (90, 180, 270)
+
 # Anemometer
 Wind sensor. Some can also measure wind direction.
 
