@@ -106,6 +106,8 @@ Vane Anemometer would be best suited for the project because:
 
 # Spectrometer
 
+### StellarNet Inc GREEN-Wave
+
 * [StellarNet Inc GREEN-Wave Low Cost Spectrometer](https://www.stellarnet.us/spectrometers/green-wave-low-cost-spectrometers/)
 * [Spectrometer Python Application Driver for Windows, Linux, RasPi, Mac, etc](https://www.stellarnet.us/software/spectrometer-python-application-driver/)
 * Power and communication through USB-2
@@ -125,6 +127,13 @@ Vane Anemometer would be best suited for the project because:
     * Maybe also C# driver?
     * Provided by the company
 * [Code to make it a spectrophotometer](https://github.com/acpo/PiSpec20_stellarnet/tree/main)
+
+### Spectrometer Sampling Accessories
+
+* Need to determine what we're measuring exactly
+* Probe? Integrating Spheres? Reflectance Probes? Fluorescence Probes?
+* Get Teles to pick out an accessory
+* Also need a Fiber Optics cable?
 
 # CO2
 
