@@ -101,6 +101,14 @@ Vane Anemometer would be best suited for the project because:
 * responds well to directional airflow
 * inexpensive and does not require frequent calibration
 
+### RK120-01C Combined Wind Speed & Direction Sensor
+* [RK120-01C Combined Wind Speed & Direction Sensor](https://www.rikasensor.com/rk120-01c-combined-wind-speed-direction-sensor-1.html)
+* Measures both wind speed and direction
+* Combines a vane anemometer with a cup anemometer
+* Range: 0-45m/s
+* Resolution: 0.1m/s & 1 degree
+* Supply voltage: 12-24VDC
+
 ### RK120-07 Mini Ultrasonic Anemometer
 * https://www.rikasensor.com/rk120-07-ultrasonic-wind-speed-direction-sensor.html
 * Ultrasonic Wind Speed Direction Sensor
