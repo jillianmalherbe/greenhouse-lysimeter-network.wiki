@@ -79,22 +79,21 @@ There are five types of anemometers:
 Pros and cons of each:
 | **Type**       | **Pros**                                         | **Cons**                                              |
 |----------------|--------------------------------------------------|-------------------------------------------------------|
-| **Vane**       | Measures both speed and direction                | Mechanical parts may wear over time                  |
-|               | Accurate at low-to-moderate wind speeds           | Needs proper alignment for direction                 |
-|               | Durable and weather-resistant                     |                                                       |
-|               | Moderate power consumption                        |                                                       |
-| **Cup**        | Simple and robust design                         | Only measures wind speed (no direction)              |
-|               | Cost-effective                                    | Less accurate at very low wind speeds               |
-|               | No need for directional alignment                 |                                                       |
-| **Hot-Wire**   | Highly sensitive at low wind speeds              | Fragile; sensitive to dust and humidity             |
-|               | Fast response time                                | Requires frequent calibration                        |
-|               | Compact and lightweight                           | Higher power consumption                             |
-| **Sonic**      | No moving parts (very low maintenance)           | Expensive                                            |
-|               | Measures speed, direction, and turbulence         | Affected by noise or obstructions                   |
-|               | High accuracy and fast response                   | Overkill for typical greenhouse use                 |
-| **Pitot Tube** | Simple, no moving parts                          | Requires constant, ducted airflow                   |
-|               | Good for pressurized or ducted environments       | Not suitable for ambient greenhouse conditions       |
-|               | Low cost and compact                              | Requires differential pressure sensor               |
+| **Vane**       | Measures wind direction                          | Only provides direction, not speed                   |
+|               | Simple and low power                              | Requires proper alignment                            |
+|               | Durable in environmental conditions               | Mechanical wear over time                            |
+| **Cup**        | Measures wind speed independently of direction   | Cannot measure wind direction                        |
+|               | Simple, robust, and cost-effective                | Less accurate at low wind speeds                    |
+|               | No need for alignment                             |                                                       |
+| **Hot-Wire**   | Highly sensitive at low airspeeds                | Fragile and sensitive to dust/humidity              |
+|               | Fast response and high resolution                 | Requires frequent calibration                        |
+|               | Compact and lightweight                           | High power consumption                               |
+| **Sonic**      | No moving parts (low maintenance)                | Expensive                                            |
+|               | Measures speed, direction, and turbulence         | Sensitive to acoustic noise or physical obstructions |
+|               | High accuracy and fast response                   | May be overkill for typical greenhouse use           |
+| **Pitot Tube** | Simple, no moving parts                          | Requires ducted, steady airflow                     |
+|               | Good for pressurized airflow in controlled systems| Not suitable for ambient or low-speed conditions     |
+|               | Compact and low-cost                              | Needs differential pressure sensor                  |
 
 
 Vane Anemometer would be best suited for the project because:
