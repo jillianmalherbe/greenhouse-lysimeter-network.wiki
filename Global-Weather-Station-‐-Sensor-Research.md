@@ -177,12 +177,14 @@ The CO2 measurements were not super accurate
 * https://www.adafruit.com/product/6067
     * Absolute pressure accuracy: 0.5 hPa
     * Low pressure sensor noise: 0.32 Pa
+* $12.50
 
 ### Adafruit BME688 - Temperature, Humidity, Pressure and Gas Sensor
 * https://www.adafruit.com/product/5046
 * humidity with ±3% accuracy, barometric pressure with ±1 hPa absolute accuracy, and temperature with ±1.0°C accuracy
 * volatile organic compounds (VOC) in the air
     * detect gasses & alcohols such as Ethanol, Alcohol, and Carbon Monoxide, and perform air quality measurements
+* $19.95
 
 # SDI-12 to USB Adapter
 
