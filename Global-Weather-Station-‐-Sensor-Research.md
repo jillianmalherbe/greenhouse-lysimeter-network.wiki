@@ -72,7 +72,7 @@ There are five types of anemometers:
 * **Vane Anemometer:** measures both wind speed and direction. It has a vertical rod with a freely rotating vane at one end. The vane aligns itself with the wind direction, while the speed is measured using a separate sensor
 * **Hot-wire Anemometer:** uses a heated wire or filament to measure wind speed. As the air flows over the wire, it cools it down, and the cooling effect is used to determine the wind speed. Hot wire anemometers are often used in research and industrial applications
 * **Sonic Anemometer:** use ultrasonic sound waves to measure wind speed and direction. They consist of multiple pairs of transducers arranged in different configurations. By measuring the time it takes for sound waves to travel between transducers, wind speed and direction can be determined
-* **Pilot Tube Anemometer:** measures the velocity of a fluid (air or gas) by using a small tube facing into the flow. The pressure difference between the stagnation point (facing the flow) and the static pressure is used to calculate the fluid velocity
+* **Pitot Tube Anemometer:** measures the velocity of a fluid (air or gas) by using a small tube facing into the flow. The pressure difference between the stagnation point (facing the flow) and the static pressure is used to calculate the fluid velocity
 
 [Information here](https://www.rikasensor.com/wind-sensor.html)
 
