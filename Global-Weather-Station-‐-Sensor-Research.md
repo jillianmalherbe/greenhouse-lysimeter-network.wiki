@@ -172,6 +172,7 @@ The CO2 measurements were not super accurate
 * [Unlike the SGP30, this sensor isn't approximating it from VOC gas concentration](https://www.adafruit.com/product/3709) - it really is measuring the CO2 concentration
 * Perfect for environmental sensing, scientific experiments, air quality and ventilation studies
 * Range of 400~5000 ppm with an accuracy of ±(40 ppm + 5% of reading)
+* $49.95
 
 
 # Temperature, Humidity, Atmospheric Pressure
