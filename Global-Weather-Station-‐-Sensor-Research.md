@@ -101,6 +101,8 @@ A combination of Vane Anemometer and Cup Anemometer would be best suited for the
 * responds well to directional airflow
 * inexpensive and does not require frequent calibration
 
+Sonic could also be a good option but would likely be at a much higher price.
+
 ### RK120-01C Combined Wind Speed & Direction Sensor
 * [RK120-01C Combined Wind Speed & Direction Sensor](https://www.rikasensor.com/rk120-01c-combined-wind-speed-direction-sensor-1.html)
 * Measures both wind speed and direction
