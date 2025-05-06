@@ -96,7 +96,7 @@ Pros and cons of each:
 |               | Compact and low-cost                              | Needs differential pressure sensor                  |
 
 
-Vane Anemometer would be best suited for the project because:
+A combination of Vane Anemometer and Cup Anemometer would be best suited for the project because:
 * can handle high humidity, dust, and fluctuating temperatures better than hot-wire sensors
 * responds well to directional airflow
 * inexpensive and does not require frequent calibration
