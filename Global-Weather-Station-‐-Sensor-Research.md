@@ -122,6 +122,7 @@ Sonic could also be a good option but would likely be at a much higher price.
 ## UART: RS485 VS RS232
 * **RS-232** is a full-duplex, point-to-point interface used for shorter distances and lower data rates
 * **RS-485** is a half-duplex, multi-point interface that supports longer distances and higher data rates
+* RS232 should be sufficient for the scope of this project
 
 # Spectrometer
 
