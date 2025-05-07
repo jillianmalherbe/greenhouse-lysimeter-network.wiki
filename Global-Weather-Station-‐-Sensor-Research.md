@@ -124,6 +124,12 @@ Sonic could also be a good option but would likely be at a much higher price.
 * **RS-485** is a half-duplex, multi-point interface that supports longer distances and higher data rates
 * RS232 should be sufficient for the scope of this project
 
+Two options:
+
+1- Use the USB ports on the Raspberri Pi 5 and use adapters to convert to RS232 or RS485
+
+2- Route the UART devices to the Global PCB and use a MAX232 chip to convert to RS232
+
 # Spectrometer
 
 ### StellarNet Inc GREEN-Wave
