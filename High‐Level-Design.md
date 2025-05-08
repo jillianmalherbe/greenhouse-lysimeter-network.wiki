@@ -31,7 +31,8 @@
 ## UART: RS485 VS RS232
 * **RS-232** is a full-duplex, point-to-point interface used for shorter distances and lower data rates
 * **RS-485** is a half-duplex, multi-point interface that supports longer distances and higher data rates
-* RS232 should be sufficient for the scope of this project
+
+RS-485 seems to be better, so that's what we'll go with.
 
 Two options:
 
@@ -43,3 +44,12 @@ Two options:
 
 * https://liudresllc.com/gadget/sdi-12-usb-adapter/#buy
 * Uses python code to get data from SDI-12 sensors through USB
+
+[Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
+
+# How to use RS485 with Raspberry Pi
+
+[RS485 Module Board](https://pinout.xyz/pinout/rs485_pi)
+
+
+
