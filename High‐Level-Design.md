@@ -49,6 +49,7 @@ Two options:
 
 * [Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
 * [RS485 Module Board](https://pinout.xyz/pinout/rs485_pi)
+* [pySerial Documentation](https://pyserial.readthedocs.io/en/latest/)
 
 
 # Power
