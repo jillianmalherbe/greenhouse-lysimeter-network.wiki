@@ -40,10 +40,12 @@ Two options:
 
 2- Route the UART devices to the Global PCB and use a MAX232 chip to convert to RS232
 
-# SDI-12 to USB Adapter
+### Option 1: Modbus -> USB Adapter
 
 * https://liudresllc.com/gadget/sdi-12-usb-adapter/#buy
 * Uses python code to get data from SDI-12 sensors through USB
+
+### Option 2: Raspberry Pi UART -> RS485 Converter Circuit for PCB
 
 [Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
 
