@@ -47,11 +47,9 @@ Two options:
 
 ### Option 2: Raspberry Pi UART -> RS485 Converter Circuit for PCB
 
-[Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
+* [Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
+* [RS485 Module Board](https://pinout.xyz/pinout/rs485_pi)
 
-## How to use RS485 with Raspberry Pi
-
-[RS485 Module Board](https://pinout.xyz/pinout/rs485_pi)
 
 # Power
 
