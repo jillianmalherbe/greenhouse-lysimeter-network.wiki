@@ -47,9 +47,14 @@ Two options:
 
 [Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
 
-# How to use RS485 with Raspberry Pi
+## How to use RS485 with Raspberry Pi
 
 [RS485 Module Board](https://pinout.xyz/pinout/rs485_pi)
+
+# Power
+
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/power.png)
+
 
 
 
