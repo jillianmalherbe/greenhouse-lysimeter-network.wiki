@@ -87,10 +87,25 @@ Sonic could also be a good option but would likely be at a much higher price.
 ### RK120-07 Mini Ultrasonic Anemometer
 * https://www.rikasensor.com/rk120-07-ultrasonic-wind-speed-direction-sensor.html
 * Ultrasonic Wind Speed Direction Sensor
-* Range: 0-40m/s
-* Resolution: 0.1m/s
 * Input voltage: 12-24VDC
 * Power Consumption: 0.2W
+* Range: 0-45m/s
+* Starting Threshold: 0.1m/s
+* Resolution: 0.1m/s, 1 degrees
+
+### RK120-03 Ultrasonic Wind Speed And Direction Sensor
+* https://www.rikasensor.com/rk120-03-ultrasonic-wind-speed-direction-sensor.html
+* Range: 0-45m/s
+* Resolution: 0.01m/s, 1 degree
+* Starting Threshold: 0.1m/s
+* Heating power: Automatically turn on when the ambient temperature is below 0℃
+
+### RK120-08 Ultrasonic Wind Speed And Direction Sensor
+* https://www.rikasensor.com/rk120-08-ultrasonic-wind-speed-direction-sensor.html
+* Range: 0-60m/s
+* Resolution: 0.01m/s, 1 degree
+* Power Consumption: <0.2W (Heating not activated); <48W (Heating activated)
+* Also has heating
 
 Sonic Anemometer is preferable because 
 
