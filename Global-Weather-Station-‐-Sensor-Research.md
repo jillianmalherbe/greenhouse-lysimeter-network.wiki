@@ -118,6 +118,10 @@ Sonic Anemometer is preferable because
     * Provided by the company
 * [Code to make it a spectrophotometer](https://github.com/acpo/PiSpec20_stellarnet/tree/main)
 
+### StellarNet Inc Black-Wave
+
+[Spectrometer Dropbox Drivers](https://www.dropbox.com/scl/fo/akacjn17hwu7lq4yunlks/ACOzxbTaFvOmzS_uiB9XiJc?rlkey=73pnohsi9ro4kv222khwcz5n1&st=l2dbfi4x&dl=0)
+
 
 ### Spectrometer Sampling Accessories
 
