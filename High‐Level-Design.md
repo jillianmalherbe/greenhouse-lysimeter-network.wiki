@@ -73,12 +73,14 @@ Either module can be mapped to the GPIO port
 **Modbus TCP/IP:** uses a network (like Ethernet)
 
 **PyModbus:** library provides a wide range of features and supports various Modbus variants
-    * [PyModbus - A Python Modbus Stack](https://pymodbus.readthedocs.io/en/latest/)
+    
+* [PyModbus - A Python Modbus Stack](https://pymodbus.readthedocs.io/en/latest/)
     * This is example code to run modbus RTU using python with minimalmodbus or pymodbus libraries:
         * [MODBUS RTU [RS-485]](https://github.com/ahanjaya/Modbus-RTU/tree/main)
 
 **MinimalModbus:** a lighter and simpler library that focuses on basic functionality
-    * [MinimalModbus](https://minimalmodbus.readthedocs.io/en/stable/readme.html)
+    
+* [MinimalModbus](https://minimalmodbus.readthedocs.io/en/stable/readme.html)
 
 
 # Power
