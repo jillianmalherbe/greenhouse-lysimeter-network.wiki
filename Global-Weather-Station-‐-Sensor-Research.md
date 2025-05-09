@@ -83,7 +83,7 @@ Sonic could also be a good option but would likely be at a much higher price.
 * Range: 0-45m/s
 * Resolution: 0.1m/s & 1 degree
 * Supply voltage: 12-24VDC
-* **Not a good option because startup wind sleep is 0.5m/s**
+* **Not a good option because startup wind speed is 0.5m/s**
 
 ### RK120-07 Mini Ultrasonic Anemometer
 * https://www.rikasensor.com/rk120-07-ultrasonic-wind-speed-direction-sensor.html
