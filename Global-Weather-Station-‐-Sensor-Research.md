@@ -93,6 +93,7 @@ Sonic could also be a good option but would likely be at a much higher price.
 * Range: 0-45m/s
 * Starting Threshold: 0.1m/s
 * Resolution: 0.1m/s, 1 degrees
+* USD$205/pcs
 
 ### RK120-03 Ultrasonic Wind Speed And Direction Sensor
 * https://www.rikasensor.com/rk120-03-ultrasonic-wind-speed-direction-sensor.html
@@ -103,6 +104,7 @@ Sonic could also be a good option but would likely be at a much higher price.
 * Can measure Atmospheric Pressure
     * Range: 150-1100hPa
     * Resolution: 0.1hPa
+* USD$445/pcs
 
 ### RK120-08 Ultrasonic Wind Speed And Direction Sensor
 * https://www.rikasensor.com/rk120-08-ultrasonic-wind-speed-direction-sensor.html
@@ -110,6 +112,7 @@ Sonic could also be a good option but would likely be at a much higher price.
 * Resolution: 0.01m/s, 1 degree
 * Power Consumption: <0.2W (Heating not activated); <48W (Heating activated)
 * Also has heating
+* USD$1250/pcs
 
 
 # Spectrometer
