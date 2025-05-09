@@ -49,7 +49,22 @@ Two options:
 
 * [Serial Port setup in Raspberry Pi OS Bookworm](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
 * [RS485 Module Board](https://pinout.xyz/pinout/rs485_pi)
-* [pySerial Documentation](https://pyserial.readthedocs.io/en/latest/)
+* [pySerial Documentation](https://pyserial.readthedocs.io/en/latest/)'
+
+Raspberry Pi 5 has two UART controllers: 
+* mini UART
+    * mapped to TXD (GPIO 14) and RXD (GPIO 15)
+    * accessed using the /dev/ttySO device in Linux
+    * linked to the VPU (Vision Processing Unit) core frequency
+        * typically programmed to be dynamic, must be fixed for UART
+        * can limit the speed of the RPi, increase power consumption and heat generated, depending on the speed at which the core frequency is set
+    * smaller FIFO buffer
+        * problems at higher baud rates, making losing characters more likely
+* PL011 UART
+    * used for Bluetooth/Wireless module
+    * not linked to VPU core frequency
+
+Either module can be mapped to the GPIO port
 
 
 # Power
