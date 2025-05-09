@@ -60,15 +60,17 @@ Raspberry Pi 5 has two UART controllers:
         * can limit the speed of the RPi, increase power consumption and heat generated, depending on the speed at which the core frequency is set
     * smaller FIFO buffer
         * problems at higher baud rates, making more likely to lose characters
+    * **Not used on the Raspberry Pi 5**
 * PL011 UART
     * used for Bluetooth/Wireless module
     * not linked to VPU core frequency
     * If you need to use the Bluetooth module on the Rasperry Pi, use the mini UART controller
+    * **Bluetooth module on Raspberry Pi 5 has it's own separate interface**
 
 Either module can be mapped to the GPIO port
 
-Modbus RTU: uses a serial link (like RS-232 or RS-485) for communication
-Modbus TCP/IP: uses a network (like Ethernet)
+**Modbus RTU:** uses a serial link (like RS-232 or RS-485) for communication
+**Modbus TCP/IP:** uses a network (like Ethernet)
 
 * [PyModbus - A Python Modbus Stack](https://pymodbus.readthedocs.io/en/latest/)
 * This is example code to run modbus RTU using python with minimalmodbus or pymodbus libraries:
