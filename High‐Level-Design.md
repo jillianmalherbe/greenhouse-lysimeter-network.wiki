@@ -75,6 +75,7 @@ Either module can be mapped to the GPIO port
 * [PyModbus - A Python Modbus Stack](https://pymodbus.readthedocs.io/en/latest/)
 * This is example code to run modbus RTU using python with minimalmodbus or pymodbus libraries:
     * [MODBUS RTU [RS-485]](https://github.com/ahanjaya/Modbus-RTU/tree/main)
+* [MinimalModbus](https://minimalmodbus.readthedocs.io/en/stable/readme.html)
 
 
 # Power
