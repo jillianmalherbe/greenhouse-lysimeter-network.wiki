@@ -80,6 +80,12 @@ Either module can be mapped to the GPIO port
 * **MinimalModbus:** a lighter and simpler library that focuses on basic functionality
     * [MinimalModbus](https://minimalmodbus.readthedocs.io/en/stable/readme.html)
 
+## Plan
+
+1- Buy this RS485 Raspberry Pi Module: https://www.pishop.ca/product/rs485-can-hat-for-raspberry-pi/?gQT=2
+2- Use this wiki to test: https://www.waveshare.com/wiki/RS485_CAN_HAT
+3- Use their circuit in the weather-station-pcb schematic to create RS485 bus
+
 
 # Power
 
