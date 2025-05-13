@@ -25,3 +25,5 @@
 * [Using Raspberry Pi 3 On-Board Bluetooth for Communication](https://www.electronicwings.com/raspberry-pi/using-raspberry-pi-3-on-board-bluetooth-for-communication)
 * [nRF52832-Beacon-Mesh Matteo's Github](https://github.com/MatteoOrlandini/nRF52832-Beacon-Mesh/tree/master)
 * [nRF52-DK GetStarted](https://www.nordicsemi.com/Products/Development-hardware/nRF52-DK/GetStarted)
+
+https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/topic/exercise-1-1/
