@@ -1,0 +1,35 @@
+# Info
+
+I tried doing this on a few devices before trying it on a Windows laptop which finally worked.
+
+Macbook Air:
+
+* Within VSCode, the nRF Toolchain and SDK didn't install properly, samples weren't available
+* I was not able to build a new application
+
+Raspberry Pi Linux:
+* Not recommended to use VSCode on Raspberry Pi
+* Limited in resources
+
+
+A USB A to micro-USB is used to power and flash the nrf52832 development board.
+
+### Key words:
+
+* **DK:** Development Kit (The Development Board)
+* **SDK:** Software Development Kit
+   * We install an extension in VSCode "nRF Connect SDK" and from this we can install the SDK which lets us program the chip
+* **SoC:** System on Chip
+* **SiP:** System in a Package
+* **GPIO:** General-Purpose Input/Output 
+
+# Tutorial
+
+Follow this tutorial (Lesson 1) which walks you through installing all the required software.
+[Nordic DevAcademy Tutorial](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/)
+
+Make sure when installing the Segger Software, to check the box in the installation window to have the J-Link USB driver.
+
+If the device isn't being recognized by the Windows laptop, follow these steps:
+[Incorrect J-Link USB driver installed](https://kb.segger.com/Incorrect_J-Link_USB_driver_installed)
+
