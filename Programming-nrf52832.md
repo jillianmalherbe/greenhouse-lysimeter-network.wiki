@@ -33,3 +33,17 @@ Make sure when installing the Segger Software, to check the box in the installat
 If the device isn't being recognized by the Windows laptop, follow these steps:
 [Incorrect J-Link USB driver installed](https://kb.segger.com/Incorrect_J-Link_USB_driver_installed)
 
+[Github Tutorial examples]https://github.com/NordicDeveloperAcademy/ncs-fund)
+
+## Development Flow:
+
+* 1 - Create and Application
+* 2 - Create a build configuration
+* 3 - Open Device tree to see:
+    * Context File (.dts): where all peripherals are defined
+    * Nodes: things that control GPIOS, LEDs ect...
+* 4 - In nRF Connect:
+    * Make sure your application is selected
+    * In Actions, press build and the flash
+    * Open terminal to see it complete flash
+
