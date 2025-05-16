@@ -22,6 +22,10 @@ A USB A to micro-USB is used to power and flash the nrf52832 development board.
 * **SoC:** System on Chip
 * **SiP:** System in a Package
 * **GPIO:** General-Purpose Input/Output 
+* **API:** Application Programming Interface
+    * Refers to any software with a distinct function
+    * Interface can be thought of as a contract of service between two applications
+    * This contract defines how the two communicate with each other using requests and responses.
 
 # Tutorial
 
