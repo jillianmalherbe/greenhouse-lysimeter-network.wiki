@@ -33,7 +33,7 @@ Make sure when installing the Segger Software, to check the box in the installat
 If the device isn't being recognized by the Windows laptop, follow these steps:
 [Incorrect J-Link USB driver installed](https://kb.segger.com/Incorrect_J-Link_USB_driver_installed)
 
-[Github Tutorial examples]https://github.com/NordicDeveloperAcademy/ncs-fund)
+[Github Tutorial examples (ncs-fund)](https://github.com/NordicDeveloperAcademy/ncs-fund)
 
 ## Development Flow:
 
@@ -46,4 +46,12 @@ If the device isn't being recognized by the Windows laptop, follow these steps:
     * Make sure your application is selected
     * In Actions, press build and the flash
     * Open terminal to see it complete flash
+
+## Tutorial Examples
+
+Tutorial brings your through several examples. The solution for each example are in the Nordic Github (ncs-fund):
+
+* L1_E2: Shows how to make LEDs on dev board flicker at different intervals
+* L2_E1: When Button 1 is pushed down, LED1 turn ON
+* L2_E2: Using interrupts, when Button1 is pressed, LED is toggled
 
