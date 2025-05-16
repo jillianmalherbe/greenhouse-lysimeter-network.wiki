@@ -1,6 +1,6 @@
-# Info
+# Introduction
 
-I tried doing this on a few devices before trying it on a Windows laptop which finally worked.
+I tried setting this up on a couple devices including a Macbook and a Raspberry Pi 5 before trying it on a Windows laptop where it finally worked. The tutorial on the Nordic website are for a windows machine. This could possibly work on a more capable Linux computer.
 
 Macbook Air:
 
