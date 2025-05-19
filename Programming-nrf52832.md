@@ -26,7 +26,7 @@ A USB A to micro-USB is used to power and flash the nrf52832 development board.
     * Refers to any software with a distinct function
     * Interface can be thought of as a contract of service between two applications
     * This contract defines how the two communicate with each other using requests and responses.
-ISR: Interrupt Service Routine
+* ISR: Interrupt Service Routine
 
 # Tutorial
 
