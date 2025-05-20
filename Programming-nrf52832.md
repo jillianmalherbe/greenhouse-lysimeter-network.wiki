@@ -61,6 +61,8 @@ Tutorial brings your through several examples. The solution for each example are
 * L2_E1: When Button 1 is pushed down, LED1 turn ON
 * L2_E2: Using interrupts, when Button1 is pressed, LED is toggled
 
+[nRF52 DK Hardware](https://docs.nordicsemi.com/bundle/ug_nrf52832_dk/page/UG/dk/intro.html)
+
 # Sensors
 
 ## Pressure and Temperature Sensor - LPS28DFW
