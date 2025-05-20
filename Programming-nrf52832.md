@@ -72,6 +72,7 @@ Tutorial brings your through several examples. The solution for each example are
     * Came to the conclusion that "continuous-mode" does not work on this sensor
     * **Continuous mode:** The sensor automatically and repeatedly samples data at a fixed rate. Internally collects and averages samples.
     * **One-shot:** The sensor stays idle until you trigger a measurement manually. You must set the ONE_SHOT bit each time you want a measurement.
+* Current code utilizes one-shot for taking measurements
     
 
 
