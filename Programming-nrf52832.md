@@ -64,6 +64,7 @@ Tutorial brings your through several examples. The solution for each example are
 
 ## Pressure and Temperature Sensor - LPS28DFW
 
+* https://www.adafruit.com/product/6067
 * Working!
 * Works at 5V and 3V3
 * Datasheet useful for getting register addresses
