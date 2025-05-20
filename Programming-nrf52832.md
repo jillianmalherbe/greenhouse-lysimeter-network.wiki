@@ -60,7 +60,19 @@ Tutorial brings your through several examples. The solution for each example are
 * L2_E1: When Button 1 is pushed down, LED1 turn ON
 * L2_E2: Using interrupts, when Button1 is pressed, LED is toggled
 
-# Reading from I2C Sensor
+# Programming Sensors
+
+## Pressure and Temperature Sensor - LPS28DFW
+
+* Working!
+* Works at 5V and 3V3
+* Datasheet useful for getting register addresses
+* Initially, sensor was outputting 0 for all values
+    * Came to the conclusion that "continuous-mode" does not work on this sensor
+    * **Continuous mode:** The sensor automatically and repeatedly samples data at a fixed rate. Internally collects and averages samples.
+    * **One-shot:** The sensor stays idle until you trigger a measurement manually. You must set the ONE_SHOT bit each time you want a measurement.
+    
+
 
 
 
