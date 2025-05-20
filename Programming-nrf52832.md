@@ -2,17 +2,16 @@
 
 I tried setting this up on a couple devices including a Macbook and a Raspberry Pi 5 before trying it on a Windows laptop where it finally worked. The tutorial on the Nordic website are for a windows machine. This could possibly work on a more capable Linux computer.
 
-Macbook Air:
+### Macbook Air:
 
 * Within VSCode, the nRF Toolchain and SDK didn't install properly, samples weren't available
 * I was not able to build a new application
 
-Raspberry Pi Linux:
+### Raspberry Pi Linux:
 * Not recommended to use VSCode on Raspberry Pi
 * Limited in resources
 
-
-A USB A to micro-USB is used to power and flash the nrf52832 development board.
+A USB A to micro-USB is used to power and flash the nrf52832 development board. The pins on the chip can be assessed through the headers on the dev board.
 
 ### Key words:
 
