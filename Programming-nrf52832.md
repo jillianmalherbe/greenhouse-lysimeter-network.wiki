@@ -13,6 +13,8 @@ I tried setting this up on a couple devices including a Macbook and a Raspberry 
 
 A USB A to micro-USB is used to power and flash the nrf52832 development board. The pins on the chip can be assessed through the headers on the dev board.
 
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/dev_board_setup.jpg)
+
 ### Key words:
 
 * **DK:** Development Kit (The Development Board)
