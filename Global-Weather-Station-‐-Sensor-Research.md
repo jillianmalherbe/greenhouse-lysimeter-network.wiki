@@ -152,6 +152,8 @@ Sonic could also be a good option but would likely be at a much higher price.
 * Also need a Fiber Optics cable?
 
 ## Setup
+
+To run demo script
 ```
 cd greenhouse-lysimeter-network
 . venv/bin/activate
@@ -164,6 +166,12 @@ sudo apt install python3-usb
 
 # Run demo code
 sudo python stellarnet_demo.py
+```
+
+To plot 
+```
+sudo apt install matplotlib
+sudo python stellarnet_plot_spectrum.py
 ```
 
 # CO2
