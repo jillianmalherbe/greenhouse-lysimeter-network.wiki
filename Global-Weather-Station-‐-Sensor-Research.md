@@ -145,7 +145,7 @@ Sonic could also be a good option but would likely be at a much higher price.
 
 
 ### Spectrometer Sampling Accessories
-
+pip3 install adafruit-circuitpython-scd4x
 * Need to determine what we're measuring exactly
 * Probe? Integrating Spheres? Reflectance Probes? Fluorescence Probes?
 * Get Teles to pick out an accessory
