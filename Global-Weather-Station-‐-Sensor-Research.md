@@ -151,6 +151,21 @@ Sonic could also be a good option but would likely be at a much higher price.
 * Get Teles to pick out an accessory
 * Also need a Fiber Optics cable?
 
+## Setup
+```
+cd greenhouse-lysimeter-network
+. venv/bin/activate
+cd rpi5/drivers/Python_StellarNet_Driver_2-6
+
+# install required packages
+pip install numpy
+pip install pyusb
+sudo apt install python3-usb
+
+# Run demo code
+sudo python stellarnet_demo.py
+```
+
 # CO2
 
 [Adafruit sensor module](https://www.mouser.ca/ProductDetail/Adafruit/4867?qs=pBJMDPsKWf0ru2aWSWVb%2FA%3D%3D)
