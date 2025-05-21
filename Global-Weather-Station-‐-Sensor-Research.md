@@ -173,6 +173,8 @@ To plot
 sudo apt install matplotlib
 sudo python stellarnet_plot_spectrum.py
 ```
+Should get a png like this:
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/spectrometer_plot.png)
 
 # CO2
 
