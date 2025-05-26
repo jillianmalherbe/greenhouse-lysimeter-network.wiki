@@ -23,6 +23,9 @@ sudo python stellarnet_plot_spectrum.py
 Should get a png like this:
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/spectrometer_plot.png)
 
+# Raspberry Pi 5 Pinout
+![](https://cdn.shopify.com/s/files/1/0195/1344/2404/files/7_5_5c4a976d-c917-4049-ba8f-85bb33d52568_1024x1024.png?v=1721153056)
+
 # CO2 + Temperature + Humidity
 
 ```
@@ -37,6 +40,10 @@ CO2: 467 ppm
 Temperature: 20.2 *C
 Humidity: 45.8 %
 ```
+
+# Load point cell
+[Load Cell Amplifier HX711 Breakout Hookup Guide](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all)
+
 
 # Bluetooth
 It's best not to use the GUI on the Raspberry Pi for bluetooth. Just use terminal commands
