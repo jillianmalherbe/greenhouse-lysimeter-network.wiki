@@ -28,4 +28,5 @@
 * [Nordic DevAcademy](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/topic/exercise-1-1/)
 
 # Bluetooth Mesh Network Configuration
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/bluetooth_mesh_configuration.png)
 
