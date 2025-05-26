@@ -60,3 +60,9 @@ Inside the the bluetoothctl interface, you can use the following commands:
 * trust [MAC Address]: Trust a paired device.
 * connect [MAC Address]: Connect to a paired device.
 * disconnect [MAC Address]: Disconnect from a connected device.
+
+Steps for bluetooth connection between nRF52832 & Rpi
+* **Step 1:** Flash bluetooth code on nrRF52832 to advertise bluetooth
+* **Step 2:** Run code on Rpi to connect and get data from the nRF52832 
+    * bluetooth_test.py: Connect to device using target name
+    * button_led_test.py: Get data from lbs service
