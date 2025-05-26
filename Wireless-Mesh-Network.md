@@ -26,3 +26,6 @@
 * [nRF52832-Beacon-Mesh Matteo's Github](https://github.com/MatteoOrlandini/nRF52832-Beacon-Mesh/tree/master)
 * [nRF52-DK GetStarted](https://www.nordicsemi.com/Products/Development-hardware/nRF52-DK/GetStarted)
 * [Nordic DevAcademy](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/topic/exercise-1-1/)
+
+# Bluetooth Mesh Network Configuration
+
