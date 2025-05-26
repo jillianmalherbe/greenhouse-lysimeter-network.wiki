@@ -80,6 +80,11 @@ Tutorial brings your through several examples. The solution for each example are
 # Bluetooth
 
 [Nordic DevAcademy Bluetooth Low Energy Fundamentals](https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/lessons/lesson-1-bluetooth-low-energy-introduction/)
+
+* "peripheral_lbs" works with Raspberry Pi
+    * Can read button status and control led from Rpi terminal
+* "ble_pressure_temp_lps28"
+    * Trying to send sensor data to Rpi via bluetooth services
     
 
 
