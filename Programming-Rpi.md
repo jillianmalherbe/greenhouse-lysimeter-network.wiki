@@ -51,7 +51,7 @@ sudo systemctl start bluetooth
 bluetoothctl
 ```
 
-Inside the the bluetoothctl interface, you can use the following commands:
+### Inside the the bluetoothctl interface, you can use the following commands:
 * power on: Turn on the Bluetooth adapter.
 * scan on: Start scanning for nearby Bluetooth devices.
 * scan off: Stop scanning.
@@ -61,8 +61,11 @@ Inside the the bluetoothctl interface, you can use the following commands:
 * connect [MAC Address]: Connect to a paired device.
 * disconnect [MAC Address]: Disconnect from a connected device.
 
-Steps for bluetooth connection between nRF52832 & Rpi
+### Steps for bluetooth connection between nRF52832 & Rpi
 * **Step 1:** Flash bluetooth code on nrRF52832 to advertise bluetooth
 * **Step 2:** Run code on Rpi to connect and get data from the nRF52832 
     * bluetooth_test.py: Connect to device using target name
     * button_led_test.py: Get data from lbs service
+
+### Notes
+* Was having difficulty connecting to the nRF52832 if any level of security was implemented
