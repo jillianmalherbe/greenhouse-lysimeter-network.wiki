@@ -42,7 +42,20 @@ Humidity: 45.8 %
 ```
 
 # Load point cell
+
 [Load Cell Amplifier HX711 Breakout Hookup Guide](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all)
+
+Very specific versions of RPi.GPIO are needed to run the load_cell code.
+
+To copy the packages of a virtual environment
+```
+pip freeze > requirements.txt
+```
+To install the requirements in your virtual environment
+```
+source venv/bin/activate
+pip install -r requirements.txt
+```
 
 
 # Bluetooth
