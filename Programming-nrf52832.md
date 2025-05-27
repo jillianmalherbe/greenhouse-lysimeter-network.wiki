@@ -39,6 +39,8 @@ Make sure when installing the Segger Software, to check the box in the installat
 If the device isn't being recognized by the Windows laptop, follow these steps:
 [Incorrect J-Link USB driver installed](https://kb.segger.com/Incorrect_J-Link_USB_driver_installed)
 
+* If you try to connect a new dev board to your laptop to flash, it may not appear in connected devices. This happened and the fix was to reinstall the Segger driver for all users (make sure to check the USD driver box when going through the installation). The device should appear now in connected devices in the nRF SDK in VS Code.
+
 [Github Tutorial examples (ncs-fund)](https://github.com/NordicDeveloperAcademy/ncs-fund)
 
 ## Development Flow:
