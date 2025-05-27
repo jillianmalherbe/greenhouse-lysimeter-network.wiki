@@ -30,6 +30,10 @@
 # Bluetooth Mesh Network Configuration
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/bluetooth_mesh_configuration.png)
 
+[Bluetooth Mesh Overview](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/protocols/bt/bt_mesh/overview/index.html)
+
 * **sensor_client**: collecting all the sensor data from nodes
 * **sensor_server**: collecting data from sensors and sending it to mesh (server_client)
+
+
 
