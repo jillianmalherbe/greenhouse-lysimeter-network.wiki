@@ -34,6 +34,8 @@
 
 * **sensor_client**: collecting all the sensor data from nodes
 * **sensor_server**: collecting data from sensors and sending it to mesh (server_client)
+* Raspberryi Pi 5 does not possess a Bluetooth mesh stack so a proxy node is needed
+* **Proxy node:** allows legacy Bluetooth LE devices to participate in the mesh network by establishing a GATT connection to a mesh device that has the proxy feature enabled (Proxy node)
 
 
 
