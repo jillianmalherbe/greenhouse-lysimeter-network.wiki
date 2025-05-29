@@ -198,3 +198,8 @@ The CO2 measurements were not super accurate
     * detect gasses & alcohols such as Ethanol, Alcohol, and Carbon Monoxide, and perform air quality measurements
 * $19.95
 
+
+# Pyranometer
+
+* [SP-610-SS Downward Looking Thermopile Pyranometer](https://www.apogeeinstruments.com/sp-610-ss-downward-looking-thermopile-pyranometer/?searchid=127895&search_query=#product-tab-information)
+* Analog output
