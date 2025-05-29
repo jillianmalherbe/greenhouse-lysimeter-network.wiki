@@ -84,7 +84,7 @@ Either module can be mapped to the GPIO port
 
 * 1- Buy this RS485 Raspberry Pi Module: https://www.pishop.ca/product/rs485-can-hat-for-raspberry-pi/?gQT=2
 * 2- Use this wiki to test: https://www.waveshare.com/wiki/RS485_CAN_HAT
-    * Buy this cable to test: [M8 4POS IP68 Cable](https://www.digikey.ca/en/products/detail/phoenix-contact/1095872/10477332?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLlhT_-7gHSzMohgJATbL9VbXN&gclid=CjwKCAjwz_bABhAGEiwAm-P8YYuOdPHIC0sq77Ej6hOtsOzr7fIb1NowJpb42zNqadA53cXzzKd7nRoCrfcQAvD_BwE&gclsrc=aw.ds)
+    * Buy this cable to test: [M8 6POS IP68 Cable](https://www.digikey.ca/en/products/detail/amphenol-ltw/8A-06AMMM-SL7A01/7616819)
 * 3- Use their circuit in the weather-station-pcb schematic to create RS485 bus
 
 
