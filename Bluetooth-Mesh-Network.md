@@ -30,6 +30,8 @@
 ### Keywords
 
 * **DFU**: Device Firmware Updates
+* **ATT:** Attribute Protocal
+* **GATT:** Generic Attribute Profile
 
 # Bluetooth Mesh Network Configuration
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/bluetooth_mesh_configuration.png)
