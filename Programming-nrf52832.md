@@ -65,7 +65,7 @@ Tutorial brings your through several examples. The solution for each example are
 
 [nRF52 DK Hardware](https://docs.nordicsemi.com/bundle/ug_nrf52832_dk/page/UG/dk/intro.html)
 
-# Sensors
+# Sensor Drivers
 
 ## Pressure and Temperature Sensor - LPS28DFW
 
@@ -78,6 +78,7 @@ Tutorial brings your through several examples. The solution for each example are
     * **Continuous mode:** The sensor automatically and repeatedly samples data at a fixed rate. Internally collects and averages samples.
     * **One-shot:** The sensor stays idle until you trigger a measurement manually. You must set the ONE_SHOT bit each time you want a measurement.
 * Current code utilizes one-shot for taking measurements
+
 
 # Bluetooth
 
