@@ -89,6 +89,14 @@ Tutorial brings your through several examples. The solution for each example are
 * "ble_pressure_temp_lps28"
     * Trying to send sensor data to Rpi via bluetooth services
     
+## Application descriptions
+
+* pressure_temp_lps28: Outputs the temperature and pressure values measured by the lps28 sensor to the serial terminal.
+* ble_temperature_temp_lps28: Outputs the temperature and pressure values measured by the lps28 sensor to the terminal of the Raspberry Pi 5. The nrf52832 puts the values in a GATT which are used for classic bluetooth connections. The Rpi reads the GATT and outputs it to it's terminal.
+* sensor_server: sample taken from nrf-sdk github. Simulates having five elements in one application using "model_handler.c". The one in the repo is unchanged from the sample. The statues and value of all elements can be seen in the NRF Mesh app once the node has been provisioned
+* sensor_server_attemps: Trying to send lps28 sensor data via the mesh server. Got chatgpt tp generate some files. The application can build but when flashed, the board outputs errors and doesn't boot (hooks.c:139). Something to do with using the sensor code before you're allowed to.
+* l7_e1_sol: In the NRF Intermediate Tutorial. Example of building a driver for a sensor that can be called into main. Kinda complicated.
+* sensor_stub: Also taken from nrf-sdk samples. Shows how sensor values should be given to the mesh network. Not an example, just an outline.
 
 
 
