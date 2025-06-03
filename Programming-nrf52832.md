@@ -98,6 +98,12 @@ Tutorial brings your through several examples. The solution for each example are
 * **l7_e1_sol:** In the NRF Intermediate Tutorial. Example of building a driver for a sensor that can be called into main. Kinda complicated.
 * **sensor_stub:** Also taken from nrf-sdk samples. Shows how sensor values should be given to the mesh network. Not an example, just an outline.
 
+### Debugging Notes
 
-
+These two lines in prj.conf caused a boot error on the chip:
+```
+CONFIG_NEWLIB_LIBC=y
+CONFIG_NEWLIB_LIBC_FLOAT_PRINTF=y
+```
+Just take them out.
 
