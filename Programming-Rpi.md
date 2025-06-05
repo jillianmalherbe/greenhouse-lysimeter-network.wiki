@@ -91,3 +91,14 @@ bluetoothctl
 
 ### Notes
 * Was having difficulty connecting to the nRF52832 if any level of security was implemented
+
+# UART CSV LOG
+```
+pip install picocom
+
+# Read serial output from nrf52832
+picocom -b115200 /dev/ttyACM0
+
+# To exit picocom
+Ctrl-A Ctrl-X
+```
