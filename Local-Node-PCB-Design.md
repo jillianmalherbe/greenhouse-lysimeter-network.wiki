@@ -2,6 +2,7 @@
 
 * [Documentation for nRF52832](https://docs.nordicsemi.com/category/nRF52832-category)
 * [nRF52 DK Hardware](https://docs.nordicsemi.com/bundle/ug_nrf52832_dk/page/UG/dk/intro.html)
+* [nrf52832 Product Specification](https://docs.nordicsemi.com/bundle/ps_nrf52832/page/nrf52832_ps.html)
 
 # Keyword
 
