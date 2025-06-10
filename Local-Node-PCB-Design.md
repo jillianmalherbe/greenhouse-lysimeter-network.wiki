@@ -8,3 +8,4 @@
 # Keyword
 
 * **PDK**: Project Development Kit
+* **DFM**: Design For Manufacturing
