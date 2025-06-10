@@ -9,3 +9,5 @@
 
 * **PDK**: Project Development Kit
 * **DFM**: Design For Manufacturing
+* **SMD**: Surface Mount Device
+* **SMT**: Surface Mount Technology
