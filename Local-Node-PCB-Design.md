@@ -13,3 +13,5 @@
 * **SMT**: Surface Mount Technology
 * **EMI**: Electromagnetic Interference
 * **EMC**: Electromagnetic Compatibility
+* **hi-pot test**: High Potential Test (opposite of continuity check)
+
