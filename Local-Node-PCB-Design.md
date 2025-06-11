@@ -11,3 +11,5 @@
 * **DFM**: Design For Manufacturing
 * **SMD**: Surface Mount Device
 * **SMT**: Surface Mount Technology
+* **EMI**: Electromagnetic Interference
+* **EMC**: Electromagnetic Compatibility
