@@ -203,3 +203,10 @@ The CO2 measurements were not super accurate
 
 * [SP-610-SS Downward Looking Thermopile Pyranometer](https://www.apogeeinstruments.com/sp-610-ss-downward-looking-thermopile-pyranometer/?searchid=127895&search_query=#product-tab-information)
 * Analog output
+
+
+# PAR Sensor
+
+* Like a light sensor
+
+# Fish-eye camera?
