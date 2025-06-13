@@ -15,3 +15,5 @@
 * **EMC**: Electromagnetic Compatibility
 * **hi-pot test**: High Potential Test (opposite of continuity check)
 
+# Global Weather Station PCB
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/global_pcb.png)
