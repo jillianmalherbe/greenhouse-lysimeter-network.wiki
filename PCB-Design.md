@@ -17,3 +17,11 @@
 
 # Global Weather Station PCB
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/global_pcb.png)
+
+For information about Raspberry Pi UART, Chatgpt "RS485 with Raspberry Pi" under "Greenhouse"
+* Raspberry Pi 5 has up to five UARTs
+* To parse nrf52832 output and do RS485 communication with Modbus devices, simply use one UART for each purpose
+* UART0 is enabled by default but the others can be enabled manually
+
+### Questions
+* Other than the Spectrometer, all other sensors are powered through the PCB?
