@@ -4,6 +4,7 @@
 * [nRF52 DK Hardware](https://docs.nordicsemi.com/bundle/ug_nrf52832_dk/page/UG/dk/intro.html)
 * [nrf52832 Product Specification](https://docs.nordicsemi.com/bundle/ps_nrf52832/page/nrf52832_ps.html)
 * [Altium Student Course](https://education.altium.com/)
+* [Getting Started With nRF52 MCU in a PCB](https://resources.altium.com/p/getting-started-nrf52-mcu-pcb)
 
 # Keyword
 
