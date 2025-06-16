@@ -18,6 +18,8 @@
 * **hi-pot test**: High Potential Test (opposite of continuity check)
 
 # Global Weather Station PCB
+
+## Block Diagram 
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/global_pcb.png)
 
 For information about Raspberry Pi UART, Chatgpt "RS485 with Raspberry Pi" under "Greenhouse"
@@ -29,6 +31,9 @@ For information about Raspberry Pi UART, Chatgpt "RS485 with Raspberry Pi" under
 * Other than the Spectrometer, all other sensors are powered through the PCB?
 
 # Local Node PCB
+
+## Block Diagram
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/local_pcb.png)
 
 ## Programming Connector
 
