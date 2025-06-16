@@ -1,6 +1,8 @@
-While working remote:
+Things that can be done now:
 
-- [ ] Install Altium and do tutorial
 - [ ] Begin designing local and global pcb
+- [ ] Order Prototype of PCBs for testing
 - [ ] Design and make aspirated radiation shield
+
+Later:
 - [ ] Design structure for all global instruments
