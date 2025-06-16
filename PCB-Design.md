@@ -17,6 +17,16 @@
 * **EMC**: Electromagnetic Compatibility
 * **hi-pot test**: High Potential Test (opposite of continuity check)
 
+### Research
+
+* **JTAG**: Joint Test Action Group
+    * JTAG is a protocol and hardware interface standard used for testing, programming, and debugging microcontrollers and FPGAs.
+    * It defines a standard pinout and communication method (TDI, TDO, TMS, TCK)
+* **J-Link**:
+    * J-Link is a family of hardware debug probes made by SEGGER.
+    * A J-Link probe implements JTAG (and SWD) to connect to a target microcontroller.
+* J-Link is the tool, JTAG is the method
+
 # Global Weather Station PCB
 
 ## Block Diagram 
