@@ -208,5 +208,8 @@ The CO2 measurements were not super accurate
 # PAR Sensor
 
 * Like a light sensor
+* [Apogee Quantum (PAR) Sensors / Meters](https://www.apogeeinstruments.com/quantum/)
+* More expensive one goes in global weather station
+* Less expensive one goes in local nodes
 
 # Fish-eye camera?
