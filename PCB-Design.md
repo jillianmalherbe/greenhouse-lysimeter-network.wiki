@@ -27,3 +27,10 @@ For information about Raspberry Pi UART, Chatgpt "RS485 with Raspberry Pi" under
 
 ### Questions
 * Other than the Spectrometer, all other sensors are powered through the PCB?
+
+# Local Node PCB
+
+## Programming Connector
+
+Might need to buy this in order to test if SWD pins an work to program the board instead of the MicroUSB-B connector. This way the board can receive power from another source - might be simpler because power is received from the battery/solar pannels. [J-Link EDU Mini](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/)
+
