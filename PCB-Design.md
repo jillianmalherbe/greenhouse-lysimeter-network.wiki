@@ -35,11 +35,13 @@ For information about Raspberry Pi UART, Chatgpt "RS485 with Raspberry Pi" under
 ## Block Diagram
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/local_pcb.png)
 
-## Programming Connector
+## Programming Connector/Probe
 
 Might need to buy this in order to test if SWD pins an work to program the board instead of the MicroUSB-B connector. This way the board can receive power from another source - might be simpler because power is received from the battery/solar pannels. [J-Link EDU Mini](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/)
 
 More information on these Segger debug probes: [SWD and SWO (also called SWV) Compatibility](https://www.segger.com/products/debug-probes/j-link/technology/interface-description/#swd-and-swo-also-called-swv-compatibility)
+
+The nRF52 DK has a built in J-Link Debugger but we should not have to put one on every custom PCB. Therefore, an external debugger is required to program the chips through J-Link using SWD pins.
 
 ## Real Time Clock (RTC)
 
