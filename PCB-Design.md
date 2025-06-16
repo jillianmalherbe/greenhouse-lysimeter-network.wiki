@@ -36,3 +36,6 @@ Might need to buy this in order to test if SWD pins an work to program the board
 
 More information on these Segger debug probes: [SWD and SWO (also called SWV) Compatibility](https://www.segger.com/products/debug-probes/j-link/technology/interface-description/#swd-and-swo-also-called-swv-compatibility)
 
+## Real Time Clock (RTC)
+
+Local nodes will send the data live to the client node (weather station) and the client will timestamp it. Also no need for external memory on the local nodes since data is being sent in real time.
