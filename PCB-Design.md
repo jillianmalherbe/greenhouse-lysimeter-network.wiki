@@ -46,6 +46,8 @@ Main difference is that nRF52832:
 * has less flash and ram
 * has less available GPIOs
 
+I think this is ok and the nrf52832 is a good choice for MCU.
+
 # Global Weather Station PCB
 
 ## Block Diagram 
