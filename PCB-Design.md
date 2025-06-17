@@ -27,6 +27,25 @@
     * A J-Link probe implements JTAG (and SWD) to connect to a target microcontroller.
 * J-Link is the tool, JTAG is the method
 
+## MCU
+
+nrf52832 vs nrf52840
+| Feature                  | nRF52832                          | nRF52840                                 |
+|--------------------------|-----------------------------------|------------------------------------------|
+| **Native USB**           | ❌ No USB PHY/controller          | ✅ Full-speed USB 2.0 PHY & controller   |
+| **Flash / RAM**          | 512 KB / 64 KB                    | 1 MB / 256 KB                            |
+| **BLE PHY**              | 1 Mbps + Coded PHY (S8/S2)        | 1 Mbps + Coded PHY + 2 Mbps LE 2M        |
+| **Crypto accel.**        | AES-128 only                      | AES-128, SHA-256, ECC, RNG               |
+| **Max GPIO**             | ~32                               | ~48                                      |
+| **External QSPI support**| ❌ No                             | ✅ Yes                                   |
+| **Package & BOM cost**   | Lower cost, smaller footprint     | Higher cost, larger package              |
+| **Power consumption**    | Slightly lower                    | Slightly higher (but same order of mA)   |
+
+Main difference is that nRF52832:
+* does not have a USB interface
+* has less flash and ram
+* has less available GPIOs
+
 # Global Weather Station PCB
 
 ## Block Diagram 
