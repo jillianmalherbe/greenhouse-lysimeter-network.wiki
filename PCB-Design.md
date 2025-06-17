@@ -51,7 +51,9 @@ Might need to buy this in order to test if SWD pins an work to program the board
 
 More information on these Segger debug probes: [SWD and SWO (also called SWV) Compatibility](https://www.segger.com/products/debug-probes/j-link/technology/interface-description/#swd-and-swo-also-called-swv-compatibility)
 
-The nRF52 DK has a built in J-Link Debugger but we should not have to put one on every custom PCB. Therefore, an external debugger is required to program the chips through J-Link using SWD pins.
+The nRF52 DK has a built in J-Link Debugger but we should not have to put one on every custom PCB. Therefore, an external debugger is required to program the chips through J-Link using SWD pins. 
+
+The nrf52832 does not have a native USB interface. The nrf52840 does. The choice between the two depends on if we want a usb interface on every chip or if the SWD debugger is good enough.
 
 ## Real Time Clock (RTC)
 
