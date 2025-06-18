@@ -213,3 +213,11 @@ The CO2 measurements were not super accurate
 * Less expensive one goes in local nodes
 
 # Fish-eye camera?
+
+# Wind Sensor
+
+* [Wind Sensor Rev. C - Modern Device](https://moderndevice.com/en-ca/products/wind-sensor)
+* Supply Voltage: 4-5 V
+* Supply Current: 20 - 40 mA
+* Signal output: 0 to VCC
+* Useful wind velocities: 0-60 mph
