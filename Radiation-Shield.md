@@ -6,6 +6,7 @@
 # Fan
 
 * [Fan used in other aspirated radiation shields](https://www.digikey.ca/en/products/detail/mechatronics-fan-group/F8025X12B-FHR-EM/5424762?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljqdu2hpCfEpDET5e49ElxO4&gclid=CjwKCAjwx8nCBhAwEiwA_z__03P59FIdxVsqPUM1xP6EHmjQjidq_WrCsgGqNNlP5uSy3xwzedrj7BoChYoQAvD_BwE&gclsrc=aw.ds)
+* This one consumes much less current: [FAN AXIAL 80X25MM 12VDC WIRE](https://www.digikey.ca/en/products/detail/mechatronics-fan-group/F8025S12B2-FHR-TTL/8119989?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljqdu2hpCfEpDET5e49ElxO4&gclid=CjwKCAjwx8nCBhAwEiwA_z__0-R2LhQFlmk68u8NgbgPo750AoWSJb7qnbMx0A1n_YU1gjvibIGpwhoCy5MQAvD_BwE&gclsrc=aw.ds)
 
 # Structure
 
