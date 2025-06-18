@@ -61,6 +61,12 @@ For information about Raspberry Pi UART, Chatgpt "RS485 with Raspberry Pi" under
 ### Questions
 * Other than the Spectrometer, all other sensors are powered through the PCB?
 
+## RS485 Interface
+Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
+
+* [RS485 CAN HAT for Raspberry Pi](https://www.pishop.ca/product/rs485-can-hat-for-raspberry-pi/?gQT=2)
+* [RS485_CAN_HAT_Schematic](https://files.waveshare.com/upload/1/1d/RS485_CAN_HAT_Schematic.pdf)
+
 # Local Node PCB
 
 ## Block Diagram
