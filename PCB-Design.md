@@ -72,7 +72,7 @@ Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
 ## Block Diagram
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/local_pcb.png)
 
-Pyronometer and Pyrgeometer go on every treatment group but connectors for these will be included on every local pcb. IR and wind sensors go one every local node.
+Pyronometer and Pyrgeometer go on every treatment group but connectors for these will be included on every local pcb. IR and wind sensors go on every local node.
 
 ## Programming Connector/Probe
 
