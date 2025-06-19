@@ -25,6 +25,9 @@ sudo python stellarnet_plot_spectrum.py
 Should get a png like this:
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/spectrometer_plot.png)
 
+With this data, we can use another function to get the irradiance data and get this plot:
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/irradiance_plot.png)
+
 # Raspberry Pi 5 Pinout
 ![](https://cdn.shopify.com/s/files/1/0195/1344/2404/files/7_5_5c4a976d-c917-4049-ba8f-85bb33d52568_1024x1024.png?v=1721153056)
 ![](https://www.hackatronic.com/wp-content/uploads/2024/03/Raspberry-Pi-5-Pinout--1210x642.jpg)
