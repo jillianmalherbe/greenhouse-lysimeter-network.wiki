@@ -72,6 +72,8 @@ Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
 ## Block Diagram
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/local_pcb.png)
 
+Pyronometer and Pyrgeometer go on every treatment group but connectors for these will be included on every local pcb. IR and wind sensors go one every local node.
+
 ## Programming Connector/Probe
 
 Might need to buy this in order to test if SWD pins an work to program the board instead of the MicroUSB-B connector. This way the board can receive power from another source - might be simpler because power is received from the battery/solar pannels. [J-Link EDU Mini](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/)
@@ -81,8 +83,6 @@ More information on these Segger debug probes: [SWD and SWO (also called SWV) Co
 The nRF52 DK has a built in J-Link Debugger but we should not have to put one on every custom PCB. Therefore, an external debugger is required to program the chips through J-Link using SWD pins. 
 
 The nrf52832 does not have a native USB interface. The nrf52840 does. The choice between the two depends on if we want a usb interface on every chip or if the SWD debugger is good enough.
-
-Pyronometer and Pyrgeometer go on every treatment group but connectors for these will be included on every local pcb. IR and wind sensors go one every local node.
 
 ## Real Time Clock (RTC)
 
