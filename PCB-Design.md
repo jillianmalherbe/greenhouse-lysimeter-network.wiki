@@ -66,6 +66,20 @@ Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
 
 * [RS485 CAN HAT for Raspberry Pi](https://www.pishop.ca/product/rs485-can-hat-for-raspberry-pi/?gQT=2)
 * [RS485_CAN_HAT_Schematic](https://files.waveshare.com/upload/1/1d/RS485_CAN_HAT_Schematic.pdf)
+* [Texas Instruments: The RS-485 Design Guide](https://www.ti.com/lit/an/slla272d/slla272d.pdf)
+
+### Connectors
+
+There's a few options for RS485 connectors. The Modbus devices have M8 6 pin female connectors.
+* 1- DB-9 Connectors
+    * [CONN D-SUB RCPT 9POS VERT SOLDER](https://www.digikey.ca/en/products/detail/w-rth-elektronik/61800925123/10484678?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpJAuUtLPv9Gjpf9CZ55K9PfucMFtgJB2mtnOgN2rycXgdlEqyoJFFMaAn3JEALw_wcB&gclsrc=aw.ds)
+    * Kinda bulky
+* 2 - M8 6-pin PCB Connector
+    * [M8 PANEL 90 PCB CONN](https://www.digikey.ca/en/products/detail/amphenol-ltw/M8AS-06PMMR-SF8001/7618863?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpK9RZq59ICJso1vrtBmRLWWMYUVPrBpqx26CNkhfd-mvSiWcbAl_LwaApQxEALw_wcB&gclsrc=aw.ds)
+    * Expensive (~$14/connector)
+* 3 - RJ45 Connector
+    * [CONN MOD JACK 8P8C R/A UNSHLD](https://www.digikey.ca/en/products/detail/te-connectivity-amp-connectors/1-1734264-1/5263528?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpKvNzH_46wKSQsqHtl4mSjUselHyLX15XrkXZ8eHwjAZLeJSl2HeWwaAjE9EALw_wcB&gclsrc=aw.ds)
+    * Typically used for ethernet - might be confusing
 
 # Local Node PCB
 
