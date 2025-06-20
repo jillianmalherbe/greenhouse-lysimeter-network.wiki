@@ -84,6 +84,13 @@ There's a few options for RS485 connectors. The Modbus devices have M8 6 pin fem
     * [5.08 MM TERMINAL BLOCK, HORIZONT](https://www.digikey.ca/en/products/detail/w-rth-elektronik/691213510002/11477374?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpJAyEPwXxi3hpTD9STZXcB0sQkfS0W9qwoGwZGZfQvzl-PGxw4GUxAaAg8REALw_wcB&gclsrc=aw.ds)
     * Easy to connect to
 
+## I2C Sensor Connectors
+
+Use the same connectors that were included on the capstone PCBs
+* [JST Connector Header 5 pin](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B5B-XH-A/1530483)
+* [JST Connector Receptacle 5-pin](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/XHP-5/1125486)
+* [Crimps 22-28 AWG](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/SXH-001T-P0-6/527370)
+
 # Local Node PCB
 
 ## Block Diagram
