@@ -114,7 +114,7 @@ It might be nice to have more than 4 channels since three will already be used.
 
 ## Buck Converter
 
-* [IC REG BUCK 5V 2A 8SOIC](https://www.digikey.ca/en/products/detail/texas-instruments/TPS5405DR/3478039?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlh-WxxoTiO2bbDTneaRsmdDI&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpL1kkLzDYn_Gqqrzdj8DuxVu2HRIS2-seahnjewZi_Q5glBLw2AAl4aAuM3EALw_wcB&gclsrc=aw.ds
+* [IC REG BUCK 5V 2A 8SOIC](https://www.digikey.ca/en/products/detail/texas-instruments/TPS5405DR/3478039?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlh-WxxoTiO2bbDTneaRsmdDI&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpL1kkLzDYn_Gqqrzdj8DuxVu2HRIS2-seahnjewZi_Q5glBLw2AAl4aAuM3EALw_wcB&gclsrc=aw.ds)
 * Voltage - Input (Min): 6.5V
 * Voltage - Input (Max): 28V
 * Voltage - Output (Min/Fixed): 5V
