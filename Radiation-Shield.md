@@ -5,8 +5,14 @@
 
 # Fan
 
+### 80x80 mm
+
 * [Fan used in other aspirated radiation shields](https://www.digikey.ca/en/products/detail/mechatronics-fan-group/F8025X12B-FHR-EM/5424762?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljqdu2hpCfEpDET5e49ElxO4&gclid=CjwKCAjwx8nCBhAwEiwA_z__03P59FIdxVsqPUM1xP6EHmjQjidq_WrCsgGqNNlP5uSy3xwzedrj7BoChYoQAvD_BwE&gclsrc=aw.ds)
 * This one consumes much less current: [FAN AXIAL 80X25MM 12VDC WIRE](https://www.digikey.ca/en/products/detail/mechatronics-fan-group/F8025S12B2-FHR-TTL/8119989?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljqdu2hpCfEpDET5e49ElxO4&gclid=CjwKCAjwx8nCBhAwEiwA_z__0-R2LhQFlmk68u8NgbgPo750AoWSJb7qnbMx0A1n_YU1gjvibIGpwhoCy5MQAvD_BwE&gclsrc=aw.ds)
+
+### 40x40 mm
+* [FAN AXIAL 40X10MM 12VDC WIRE](https://www.digikey.ca/en/products/detail/sunon-fans/HA40101V4-1000U-A99/6198728?gad_source=1&gad_campaignid=20291741917&gbraid=0AAAAADrbLlgkFct4MLmU258T5UEmThpVG&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpKbJmFSkt_NnlGF7n4Wnqks4JFUtqLk1YyhytBtb8Hcx5wHIPMZD2QaAk8vEALw_wcB&gclsrc=aw.ds)
+* [FAN AXIAL 40X20MM BALL 5VDC WIRE](https://www.digikey.ca/en/products/detail/qualtek/FAD1-04020BBLW11/2600063?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLlgGey05aOZDfVQuk6vbi9vuU&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpLPGu1nfQyQDiz10fyVxRZXCARhPchc-sx15KeqbgX6VGBadm-dyysaAupZEALw_wcB&gclsrc=aw.ds)
 
 # Structure
 
