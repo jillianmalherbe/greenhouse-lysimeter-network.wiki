@@ -110,6 +110,8 @@ Two options:
 * 2 - ADS1x15 series (I2C, 4 channels, 12-16 bit
     * [IC ADC 12BIT SIGMA-DELTA 10VSSOP](https://www.digikey.ca/en/products/detail/texas-instruments/ADS1015IDGSR/5222640?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlh-WxxoTiO2bbDTneaRsmdDI&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIdG3_NzNJPI4C6GBigTKyaunu05eejamYIfuf68KXE9eWROAWeYPUaAileEALw_wcB&gclsrc=aw.ds)
 
+It might be nice to have more than 4 channels since three will already be used.
+
 # Local Node PCB
 
 ## Block Diagram
