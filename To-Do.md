@@ -1,4 +1,4 @@
-Things that can be done now:
+## Things that can be done now:
 
 - [ ] Design first version of global pcb
     - [ ] Choose I2C Connectors
@@ -11,7 +11,7 @@ Things that can be done now:
 - [ ] Design and make aspirated radiation shield
 - [ ] Try Spectrometer code for photon conversion using irradiance data
 
-Later:
+## Later:
 - [ ] Design structure for all global instruments
 - [ ] Test J-Link debugger probe
     - [ ] Device between nrf52832 and nrf52840
