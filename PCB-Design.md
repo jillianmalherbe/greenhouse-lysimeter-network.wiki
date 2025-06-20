@@ -96,6 +96,11 @@ Use the same connectors as the I2C connectors but only 3 pins required
 
 [CONN HEADER VERT 3POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpL5fgE2t2ItxoRrN9l49vGWTeUIoXVBxjaKQy8gu5pXUOW-49fT0zUaAthoEALw_wcB&gclsrc=aw.ds)
 
+## Fan Connector
+Also use JST XH line but only 2 pins.
+
+[CONN HEADER VERT 2POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIKR6fK1hCKjFNEiBkLsd7VRJDlVq_TrG1aAW3KtXEte6lw6kQ3reIaArafEALw_wcB&gclsrc=aw.ds)
+
 # Local Node PCB
 
 ## Block Diagram
