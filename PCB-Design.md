@@ -120,6 +120,8 @@ It might be nice to have more than 4 channels since three will already be used.
 * Voltage - Output (Min/Fixed): 5V
 * Current - Output: 2A
 
+The datasheet was referenced to choose the capacitor and inductor values. I chose the same values that were calculated in the example (12V input, 1A output).
+
 # Local Node PCB
 
 ## Block Diagram
