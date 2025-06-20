@@ -1,9 +1,18 @@
 Things that can be done now:
 
-- [ ] Device between nrf52832 and nrf52840
-- [ ] Begin designing local and global pcb
+- [ ] Design first version of global pcb
+    - [ ] Choose I2C Connectors
+    - [ ] Choose Modbus Connector
+    - [ ] Choose ADC Connector
+        - [ ] Maybe a different connector for 12V & 5V sensors
+    - [ ] Choose fan connector
+    - [ ] Design and add 12V->5V buck converter to power schematic
 - [ ] Order Prototype of PCBs for testing
 - [ ] Design and make aspirated radiation shield
+- [ ] Try Spectrometer code for photon conversion using irradiance data
 
 Later:
 - [ ] Design structure for all global instruments
+- [ ] Test J-Link debugger probe
+    - [ ] Device between nrf52832 and nrf52840
+
