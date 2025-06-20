@@ -92,7 +92,11 @@ Use the same connectors that were included on the capstone PCBs
 * [Crimps 22-28 AWG](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/SXH-001T-P0-6/527370)
 
 ## Analog Sensor Connectors
-Use the same connectors as the I2C connectors but only 3 pins required
+Use the same connectors as the I2C connectors but only 3 pins required.
+
+* The PAR Sensors need 7-24V
+* Wind Sensor needs 4-5V
+* Need two different connectors so that the wind sensor doesn't fry.
 
 [CONN HEADER VERT 3POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpL5fgE2t2ItxoRrN9l49vGWTeUIoXVBxjaKQy8gu5pXUOW-49fT0zUaAthoEALw_wcB&gclsrc=aw.ds)
 
