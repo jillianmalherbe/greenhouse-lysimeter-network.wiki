@@ -80,6 +80,9 @@ There's a few options for RS485 connectors. The Modbus devices have M8 6 pin fem
 * 3 - RJ45 Connector
     * [CONN MOD JACK 8P8C R/A UNSHLD](https://www.digikey.ca/en/products/detail/te-connectivity-amp-connectors/1-1734264-1/5263528?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpKvNzH_46wKSQsqHtl4mSjUselHyLX15XrkXZ8eHwjAZLeJSl2HeWwaAjE9EALw_wcB&gclsrc=aw.ds)
     * Typically used for ethernet - might be confusing
+* 4 - Board Terminal Block
+    * [5.08 MM TERMINAL BLOCK, HORIZONT](https://www.digikey.ca/en/products/detail/w-rth-elektronik/691213510002/11477374?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpJAyEPwXxi3hpTD9STZXcB0sQkfS0W9qwoGwZGZfQvzl-PGxw4GUxAaAg8REALw_wcB&gclsrc=aw.ds)
+    * Easy to connect to
 
 # Local Node PCB
 
