@@ -101,6 +101,15 @@ Also use JST XH line but only 2 pins.
 
 [CONN HEADER VERT 2POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIKR6fK1hCKjFNEiBkLsd7VRJDlVq_TrG1aAW3KtXEte6lw6kQ3reIaArafEALw_wcB&gclsrc=aw.ds)
 
+## ADC
+The Raspberry Pi 5 does not have analog input pins, therefore, an ADC IC is required on the PCB for the analog output sensor like the wind sensor and Analog PAR sensors.
+
+Two options:
+* 1 - MCP3008 (SPI, 8 channels, 10-bit)
+    * [IC ADC 10BIT SAR 16SOIC](https://www.digikey.ca/en/products/detail/microchip-technology/MCP3008T-I-SL/5148847?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLlgGey05aOZDfVQuk6vbi9vuU&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpKfGGUHW9WcQjnBd1YTjIiicANHeWJ73j04Ab1kl64bYpd_7utAJLEaAr9zEALw_wcB&gclsrc=aw.ds)
+* 2 - ADS1x15 series (I2C, 4 channels, 12-16 bit
+    * [IC ADC 12BIT SIGMA-DELTA 10VSSOP](https://www.digikey.ca/en/products/detail/texas-instruments/ADS1015IDGSR/5222640?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlh-WxxoTiO2bbDTneaRsmdDI&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIdG3_NzNJPI4C6GBigTKyaunu05eejamYIfuf68KXE9eWROAWeYPUaAileEALw_wcB&gclsrc=aw.ds)
+
 # Local Node PCB
 
 ## Block Diagram
