@@ -7,6 +7,7 @@
         - [ ] Maybe a different connector for 12V & 5V sensors
     - [x] Choose fan connector
     - [x] Design and add 12V->5V buck converter to power schematic
+    - [ ] Add MCP3008 ADC to Schematic
 - [ ] Order Prototype of PCBs for testing
 - [ ] Design and make aspirated radiation shield
 - [ ] Try Spectrometer code for photon conversion using irradiance data
