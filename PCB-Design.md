@@ -74,7 +74,7 @@ Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
 | 1        | FG (Frame GND) | Cable shield / chassis ground      | Optional; tie to connector shell if used   |
 | 2        | B (Data –)     | SP3485 “B” (– differential line)   | RS-485 negative line                       |
 | 3        | A (Data +)     | SP3485 “A” (+ differential line)   | RS-485 positive line                       |
-| 4        | NC             | —                                  | No connection                              |
+| 4        | 12 V           | 12 V Net                           |                                  |
 | 5        | GND            | Common 0 V (Pi GND & 12 V GND)      | Shared reference for RS-485 and power      |
 | 6        | NC             | —                                  | No connection                              |
 | 7        | NC             | —                                  | No connection                              |
