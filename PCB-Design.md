@@ -104,6 +104,11 @@ Use the same connectors as the I2C connectors but only 3 pins required.
 
 [CONN HEADER VERT 3POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpL5fgE2t2ItxoRrN9l49vGWTeUIoXVBxjaKQy8gu5pXUOW-49fT0zUaAthoEALw_wcB&gclsrc=aw.ds)
 
+New idea: The wind sensors operate at 5V and the analog PAR sensors at 12V. What if we choose a 4-pin JST connector, add the 5V and 12V net to each connector. On the receptacles, only populate the pin with the voltage that is needed - no chance of frying 5V sensors unless receptacle crimping is incorrectly done.
+
+[CONN HEADER VERT 4POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B4B-XH-A/1651047?gad_source=1&gad_campaignid=20222764947&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm&gclid=CjwKCAjw9uPCBhATEiwABHN9K8NGeJjnKbMh9qyBBy3oPIAehOP8ecy8mpDwsm_a8zUPFgbCLC5UBRoCueUQAvD_BwE&gclsrc=aw.ds)
+[CONN RCPT HSG 4POS 2.50MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/XHP-4/683353?_gl=1*1md5gky*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw9uPCBhATEiwABHN9K8NGeJjnKbMh9qyBBy3oPIAehOP8ecy8mpDwsm_a8zUPFgbCLC5UBRoCueUQAvD_BwE&gclsrc=aw.ds&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm)
+
 ## Fan Connector
 Also use JST XH line but only 2 pins.
 
