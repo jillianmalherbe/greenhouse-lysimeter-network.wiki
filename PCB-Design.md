@@ -68,6 +68,21 @@ Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
 * [RS485_CAN_HAT_Schematic](https://files.waveshare.com/upload/1/1d/RS485_CAN_HAT_Schematic.pdf)
 * [Texas Instruments: The RS-485 Design Guide](https://www.ti.com/lit/an/slla272d/slla272d.pdf)
 
+### DB-9 Wiring
+| DB-9 Pin | Signal         | Connect To                         | Notes                                      |
+|:--------:|:---------------|:-----------------------------------|:-------------------------------------------|
+| 1        | FG (Frame GND) | Cable shield / chassis ground      | Optional; tie to connector shell if used   |
+| 2        | B (Data –)     | SP3485 “B” (– differential line)   | RS-485 negative line                       |
+| 3        | A (Data +)     | SP3485 “A” (+ differential line)   | RS-485 positive line                       |
+| 4        | NC             | —                                  | No connection                              |
+| 5        | GND            | Common 0 V (Pi GND & 12 V GND)      | Shared reference for RS-485 and power      |
+| 6        | NC             | —                                  | No connection                              |
+| 7        | NC             | —                                  | No connection                              |
+| 8        | NC             | —                                  | No connection                              |
+| 9        | NC             | —                                  | No connection                              |
+
+The last node on the RS485 bus needs to be terminated with a matching 120 ohm resistor (same that is found at the transceiver) between A and B lines.
+
 ### Modbus Connectors
 
 There's a few options for RS485 connectors. The Modbus devices have M8 6 pin female connectors.
