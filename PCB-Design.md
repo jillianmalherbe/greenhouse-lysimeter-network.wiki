@@ -114,7 +114,20 @@ Two options:
 * 2 - ADS1x15 series (I2C, 4 channels, 12-16 bit
     * [IC ADC 12BIT SIGMA-DELTA 10VSSOP](https://www.digikey.ca/en/products/detail/texas-instruments/ADS1015IDGSR/5222640?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlh-WxxoTiO2bbDTneaRsmdDI&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIdG3_NzNJPI4C6GBigTKyaunu05eejamYIfuf68KXE9eWROAWeYPUaAileEALw_wcB&gclsrc=aw.ds)
 
-It might be nice to have more than 4 channels since three will already be used.
+It might be nice to have more than 4 channels for future sensor additions. We already have three inputs.
+
+### Converting analog current output to voltage for the ADC
+
+Analog PAR sensor output specifications:
+* Imin = 4mA
+* Imax = 20mA
+* Vmax = ImaxR <= Vref
+
+If Vref = 5V:
+
+R = 5V/20mA = 250 ohms
+ 
+If shunt resistor voltage is very small (<100 mV), use op-amp to amplify the shunt voltage. I don't think this is required for this configuration.
 
 ## Buck Converter
 
