@@ -172,6 +172,10 @@ If shunt resistor voltage is very small (<100 mV), use op-amp to amplify the shu
 
 The datasheet was referenced to choose the capacitor and inductor values. I chose the same values that were calculated in the example (12V input, 1A output).
 
+* [IC REG BUCK ADJ 3A TO263-5](https://www.digikey.ca/en/products/detail/microchip-technology/LM2576WU/1027691?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljFIrqHvsGfBDZNNFWHv-0xS&gclid=CjwKCAjw9uPCBhATEiwABHN9K0gvbb6proIUwI12bADb_gNFcrXiNQ3wOOr44onWghzsMchdcwfDVxoCAWgQAvD_BwE&gclsrc=aw.ds)
+* Also outputs 5V
+* Can output up to 3A
+
 # Local Node PCB
 
 ## Block Diagram
