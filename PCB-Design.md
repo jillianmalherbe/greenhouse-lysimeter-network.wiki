@@ -97,6 +97,11 @@ Use the same connectors that were included on the capstone PCBs
 
 5 pins in case an interrupt pin is needed. I don't think we'll be using the 5th pin for our current sensors, should this be included in our design? 5 pins is also good to differentiate between analog and I2C connectors.
 
+Could also use smaller 4-pin connectors for the I2C sensors on the global station. 
+* [Connector Header Through Hole 4 position 0.059" (1.50mm)](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B4B-ZR/926566?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljFIrqHvsGfBDZNNFWHv-0xS&gclid=CjwKCAjw9uPCBhATEiwABHN9KyPhADwitKndFXfdltU2LhYaYyZW3FIcR18rb3trwkDvCRskMmW13hoCONkQAvD_BwE&gclsrc=aw.ds)
+
+![](https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/274/842/B4B-ZR_sml.jpg)
+
 ## Analog Sensor Connectors
 Use the same connectors as the I2C connectors but only 3 pins required.
 
@@ -110,6 +115,8 @@ New idea: The wind sensors operate at 5V and the analog PAR sensors at 12V. What
 
 [CONN HEADER VERT 4POS 2.5MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B4B-XH-A/1651047?gad_source=1&gad_campaignid=20222764947&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm&gclid=CjwKCAjw9uPCBhATEiwABHN9K8NGeJjnKbMh9qyBBy3oPIAehOP8ecy8mpDwsm_a8zUPFgbCLC5UBRoCueUQAvD_BwE&gclsrc=aw.ds)
 [CONN RCPT HSG 4POS 2.50MM](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/XHP-4/683353?_gl=1*1md5gky*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw9uPCBhATEiwABHN9K8NGeJjnKbMh9qyBBy3oPIAehOP8ecy8mpDwsm_a8zUPFgbCLC5UBRoCueUQAvD_BwE&gclsrc=aw.ds&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm)
+
+![](https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/327/990/B4B-XH-A%28LF%29%28SN%29_sml.jpg)
 
 ## Fan Connector
 Also use JST XH line but only 2 pins.
