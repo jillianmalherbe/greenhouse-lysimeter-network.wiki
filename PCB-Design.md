@@ -84,8 +84,9 @@ There's a few options for RS485 connectors. The Modbus devices have M8 6 pin fem
     * [5.08 MM TERMINAL BLOCK, HORIZONT](https://www.digikey.ca/en/products/detail/w-rth-elektronik/691213510002/11477374?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpJAyEPwXxi3hpTD9STZXcB0sQkfS0W9qwoGwZGZfQvzl-PGxw4GUxAaAg8REALw_wcB&gclsrc=aw.ds)
     * Easy to connect to
 
-To reduce confusion, I'm gonna choose a female DB-9 connector for the PCB and a male DB-9 connector for the Modbus cable.
-* [9 Position D-Sub Receptacle, Female Sockets Connector](https://www.digikey.ca/en/products/detail/w-rth-elektronik/618009211821/10484665?gad_source=1&gad_campaignid=20222764947&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm&gclid=CjwKCAjw9uPCBhATEiwABHN9KyKUczhm7HBmz8laILcBdXhxxEIDUt1P9nNGGJTg37b1fYEdnngCIBoC8g8QAvD_BwE&gclsrc=aw.ds)
+To reduce confusion, choosing female DB-9 connector for the PCB and a male DB-9 connector for the Modbus cable.
+* PCB Connector: [9 Position D-Sub Receptacle, Female Sockets Connector](https://www.digikey.ca/en/products/detail/w-rth-elektronik/618009211821/10484665?gad_source=1&gad_campaignid=20222764947&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm&gclid=CjwKCAjw9uPCBhATEiwABHN9KyKUczhm7HBmz8laILcBdXhxxEIDUt1P9nNGGJTg37b1fYEdnngCIBoC8g8QAvD_BwE&gclsrc=aw.ds)
+* Cable Terminal: [CONN D-SUB PLUG 9POS SOLDER CUP](https://www.digikey.ca/en/products/detail/amphenol-conec/301A10019X/3534020?gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLljFIrqHvsGfBDZNNFWHv-0xS&gclid=CjwKCAjw9uPCBhATEiwABHN9K_ngqj_RWh_VU1MdIGMc0n8OGzXmYd9mZn2MnVPqrykc37W-68LUIxoCVAEQAvD_BwE&gclsrc=aw.ds)
 
 ## I2C Sensor Connectors
 
