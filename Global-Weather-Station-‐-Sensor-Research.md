@@ -218,6 +218,18 @@ The CO2 measurements were not super accurate
 * More expensive one goes in global weather station
 * Less expensive one goes in local nodes
 
+## Modbus PAR
+
+* [Apogee Apogee Instruments SQ-522 Full-spectrum Quantum SensorSQ-522-SS Modbus Digital Output Full-spectrum Quantum SensorSQ-522-SS Modbus Digital Output Full-spectrum Quantum SensorApogee Instruments SQ-522 Full-spectrum Quantum SensorApogee Instruments SQ-522 Full-spectrum Quantum Sensor with cable connectorSQ-522-SS Modbus Digital Output Full-spectrum Quantum SensorSQ-522-SS Modbus Digital Output Full-spectrum Quantum Sensor SQ-522-SS Modbus Digital Output Full-spectrum Quantum Sensor](https://www.apogeeinstruments.com/sq-522-ss-modbus-digital-output-full-spectrum-quantum-sensor/)
+* Voltage Supply Input: 5.5 to 24 V
+* Current Draw: Max 42 mA
+
+## Analog PAR
+
+* [Apogee SQ-214-SS: Amplified 4-20 Milliamp Sun Calibration Original Quantum SensorSQ-214-SS: Amplified 4-20 Milliamp Sun Calibration Original Quantum SensorSQ-214-SS: Amplified 4-20 Milliamp Sun Calibration Original Quantum SensorSQ-214-SS: Amplified 4-20 Milliamp Sun Calibration Original Quantum SensorSQ-214-SS: Amplified 4-20 Milliamp Sun Calibration Original Quantum Sensor SQ-214-SS: Amplified 4-20 Milliamp Sun Calibration Original Quantum Sensor](https://www.apogeeinstruments.com/sq-214-ss-amplified-4-20-milliamp-sun-calibration-original-quantum-sensor/)
+* Signal: 4-20 mA
+* Calibration: Sunlight
+
 # Fish-eye camera?
 
 # Wind Sensor
