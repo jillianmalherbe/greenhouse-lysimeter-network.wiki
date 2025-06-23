@@ -68,7 +68,7 @@ Rpi5 does not support RS485, need a transceiver to do Modbus protocal.
 * [RS485_CAN_HAT_Schematic](https://files.waveshare.com/upload/1/1d/RS485_CAN_HAT_Schematic.pdf)
 * [Texas Instruments: The RS-485 Design Guide](https://www.ti.com/lit/an/slla272d/slla272d.pdf)
 
-### Connectors
+### Modbus Connectors
 
 There's a few options for RS485 connectors. The Modbus devices have M8 6 pin female connectors.
 * 1- DB-9 Connectors
@@ -83,6 +83,9 @@ There's a few options for RS485 connectors. The Modbus devices have M8 6 pin fem
 * 4 - Board Terminal Block
     * [5.08 MM TERMINAL BLOCK, HORIZONT](https://www.digikey.ca/en/products/detail/w-rth-elektronik/691213510002/11477374?gad_source=1&gad_campaignid=21020832419&gbraid=0AAAAADrbLljy49cuV6h4CL9QtVP6RpmV-&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpJAyEPwXxi3hpTD9STZXcB0sQkfS0W9qwoGwZGZfQvzl-PGxw4GUxAaAg8REALw_wcB&gclsrc=aw.ds)
     * Easy to connect to
+
+To reduce confusion, I'm gonna choose a female DB-9 connector for the PCB and a male DB-9 connector for the Modbus cable.
+* [9 Position D-Sub Receptacle, Female Sockets Connector](https://www.digikey.ca/en/products/detail/w-rth-elektronik/618009211821/10484665?gad_source=1&gad_campaignid=20222764947&gbraid=0AAAAADrbLlhQiBGrM0Oi8I7aa3x6PM9pm&gclid=CjwKCAjw9uPCBhATEiwABHN9KyKUczhm7HBmz8laILcBdXhxxEIDUt1P9nNGGJTg37b1fYEdnngCIBoC8g8QAvD_BwE&gclsrc=aw.ds)
 
 ## I2C Sensor Connectors
 
