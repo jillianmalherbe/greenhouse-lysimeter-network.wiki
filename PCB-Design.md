@@ -95,6 +95,8 @@ Use the same connectors that were included on the capstone PCBs
 * [JST Connector Receptacle 5-pin](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/XHP-5/1125486)
 * [Crimps 22-28 AWG](https://www.digikey.ca/en/products/detail/jst-sales-america-inc/SXH-001T-P0-6/527370)
 
+5 pins in case an interrupt pin is needed. I don't think we'll be using the 5th pin for our current sensors, should this be included in our design? 5 pins is also good to differentiate between analog and I2C connectors.
+
 ## Analog Sensor Connectors
 Use the same connectors as the I2C connectors but only 3 pins required.
 
