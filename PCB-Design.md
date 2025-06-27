@@ -199,3 +199,32 @@ The nrf52832 does not have a native USB interface. The nrf52840 does. The choice
 ## Real Time Clock (RTC)
 
 Local nodes will send the data live to the client node (weather station) and the client will timestamp it. Also no need for external memory on the local nodes since data is being sent in real time.
+
+# Troubleshooting
+
+### Not seeing connection lines (rats-nest)
+
+Un-hide any masked nets in the Nets panel
+
+Open the PCB panel and switch to the Nets view.
+
+If any nets show a closed‐eye icon, click the top “Nets” header eyeball to un-hide them all
+
+### Nets not appearing in the pcb editor
+
+Check your Net Identifier Scope
+If you are using Ports but still getting generic nets, you probably have scope set so Ports aren’t naming nets globally.
+
+Project → Project Options → Options → Net Identifier Scope
+
+Set to “Net Labels and Ports Global” (or “Hierarchy: Ports on Sheet Symbols” if you’re using strict hierarchical sheets).
+
+Re-compile, then update the PCB.
+
+Re-run ECO and verify
+
+Compile the schematic (Project → Compile).
+
+Back in PCB, Design → Update PCB Document → Execute ECO.
+
+You should now see your human-readable names instead of NetJ5_x.
