@@ -162,6 +162,17 @@ R = 5V/20mA = 250 ohms
  
 If shunt resistor voltage is very small (<100 mV), use op-amp to amplify the shunt voltage. I don't think this is required for this configuration.
 
+### Circuit Protection for SPI bus
+It's good practice to put small series resistors (22-47 ohms) close to Pi's header pins for:
+* 1 - Signal integrity at higher SPI clock rates (≥ 10 MHz): the resistor tames fast edges to reduce ringing/overshoot.
+* 2 - Protection: it limits fault currents if you accidentally connect the bus to another voltage domain or short the pin.
+
+For added protection:
+* No pull-ups needed.
+* Series resistors: 33 Ω on SCLK and MOSI.
+* MISO & CE0: leave direct unless you see ringing or bus-float issues; then add 33 Ω and/or a 10 kΩ pull-up on MISO.
+
+
 ## Buck Converter
 
 * [IC REG BUCK 5V 2A 8SOIC](https://www.digikey.ca/en/products/detail/texas-instruments/TPS5405DR/3478039?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlh-WxxoTiO2bbDTneaRsmdDI&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpL1kkLzDYn_Gqqrzdj8DuxVu2HRIS2-seahnjewZi_Q5glBLw2AAl4aAuM3EALw_wcB&gclsrc=aw.ds)
