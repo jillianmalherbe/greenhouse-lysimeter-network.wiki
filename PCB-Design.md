@@ -211,6 +211,28 @@ The nrf52832 does not have a native USB interface. The nrf52840 does. The choice
 
 Local nodes will send the data live to the client node (weather station) and the client will timestamp it. Also no need for external memory on the local nodes since data is being sent in real time.
 
+
+# PCB Traces and Vias
+
+## Power and GND
+
+* Polygons are used for power and GND planes
+* Three polygons: 12V, 5V and 3V3
+* GND polygons match power polygons but connect at one place in the Raspberry Pi header
+
+## Copper Traces
+
+* [JPE: PCB design: Typical layout characteristics](https://www.jpe-innovations.com/precision-point/pcb-design-typical-layout-characteristics/)
+* Digital: PCB traces were chosen to be 2mm because this is the minimum recommended by the source and also the width of the pads on the microcontroller.
+    * 0.5mm width recommended by source
+    * Bigger traces (~0.3mm) will be used when possible to reduce line resistance.
+* Analog: 0.5mm minimum width for analog signals recommended by source. 0.8mm recommended
+
+## Via Size
+
+* [Vias 101 Part 1](https://resources.altium.com/p/vias-101-part-1#:~:text=Large%3A%200.7%20mm,pad%2C%200.2%20mm)
+* Medium: 0.6 mm pad, 0.25 mm drill
+
 # Troubleshooting
 
 ### Not seeing connection lines (rats-nest)
