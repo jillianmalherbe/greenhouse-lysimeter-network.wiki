@@ -207,6 +207,8 @@ The nRF52 DK has a built in J-Link Debugger but we should not have to put one on
 
 The nrf52832 does not have a native USB interface. The nrf52840 does. The choice between the two depends on if we want a usb interface on every chip or if the SWD debugger is good enough.
 
+[Adafruit Resource: SEGGER J-Link EDU Mini - JTAG/SWD Debugger](https://www.adafruit.com/product/3571?srsltid=AfmBOopWnuK5DJlZLilsyO9k3lko9sK4qvubV1LQ5bgFUdq8qPvztuIa)
+
 ## Real Time Clock (RTC)
 
 Local nodes will send the data live to the client node (weather station) and the client will timestamp it. Also no need for external memory on the local nodes since data is being sent in real time.
