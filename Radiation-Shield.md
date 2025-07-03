@@ -100,6 +100,7 @@ List of the 3D printed parts:
 
 List of other hardware parts:
 * Three M4 rods with 12cm (size is for an assembling with 5 middle plates. Increase 2cm by each additional middle plate)
+    * M4 = 0.1575 (inches) = 5/32
 * Three M4 nuts
 * Three washers suitable for M4 size
 
