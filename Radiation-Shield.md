@@ -68,3 +68,21 @@ Cons:
 * Easy to clog
 * Brittleness
 * Drying out before use
+
+## Option 3: ASA
+
+[Bambu Lab Filament: ASA](https://bambulab.com/en-ca/filament/asa)
+
+$38.99
+
+Pros:
+* Water resistant
+* Heat resistant
+* UV resistant
+* Impact resistant
+* Wear resistant
+
+Cons:
+* Easy to warp
+* Pungent fumes
+
