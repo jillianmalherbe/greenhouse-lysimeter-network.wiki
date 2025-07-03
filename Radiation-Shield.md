@@ -102,3 +102,16 @@ List of other hardware parts:
 * Three M4 rods with 12cm (size is for an assembling with 5 middle plates. Increase 2cm by each additional middle plate)
 * Three M4 nuts
 * Three washers suitable for M4 size
+
+# Printing
+
+* Everything prints fine with 0.3mm resolution, without supports.
+* 30 to 40% infill for the wall mounting piece.
+
+
+# Assembly
+
+* There's a limit to how long an I2C cable can be. This limit is around 1m
+* If we want the cable to be longer, need bus extenders (not required for this system)
+
+
