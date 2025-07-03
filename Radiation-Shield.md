@@ -26,3 +26,45 @@ Option 2:
 
 ![](https://meteocercal.info/forum/images/01forum_img/Radiation_Shield/RadiationShield_10.jpg)
 ![](https://meteocercal.info/forum/images/01forum_img/Radiation_Shield/RS_final.jpg)
+
+Will be going with Option 2 because the 3D printed pieces are available open source.
+
+# Material
+
+Source recommends ASA, PETG or ABS for UV protection and mechanical strength.
+
+## Option 1: PETG HF
+
+[Bambu Lab Filament: PETG HF](https://bambulab.com/en-ca/filament/petg-hf)
+
+$25.99/kg
+
+Pros:
+* Much higher printing speed
+* Entry-friendly
+* Budget-friendly
+* Water & UV Resistant
+* Oil & Grease Resistant
+
+Cons:
+* Drying out before use
+
+## Option 2: PET-CF
+
+[Bambu Lab FIlament: PET CF](https://bambulab.com/en-ca/filament/pet-cf)
+
+**Only comes in black**
+
+Pros:
+* Water resistant
+* Heat resistant
+* Oil & grease resistant
+* UV resistant
+* Wear resistant
+* Exceptional in strength & stiffness
+* Dimensional stability
+
+Cons:
+* Easy to clog
+* Brittleness
+* Drying out before use
