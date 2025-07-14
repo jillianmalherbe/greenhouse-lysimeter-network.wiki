@@ -3,7 +3,7 @@
 - [x] Global PCB
     - [x] Make changes to global PCB
     - [x] Meet with Professor Pahlevani
-    - [x] Order Prototype of PCBs for testing
+    - [ ] Order Prototype of PCBs for testing
 - [ ] Design structure for all global instruments
 - [ ] Upload code for both sensors: CO2 & Pressure to github
 
