@@ -106,3 +106,9 @@ picocom -b115200 /dev/ttyACM0
 # To exit picocom
 Ctrl-A Ctrl-X
 ```
+
+# CO2 and Pressure Sensor
+
+```
+pip3 install adafruit-circuitpython-lps28
+```
