@@ -35,4 +35,42 @@
     * Read data from device
 
 
+# Local PCB Checklist
+
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/local_pcb.png)
+
+* Test Sensors - individually with breadboard
+    * Analog
+        * Temperature Sensor
+        * PAR Sensor
+        * Wind Sensor
+        * Pyranometer
+        * Pyrgiometer
+    * I2C
+        * Humidity & Pressure Sensor
+        * Load Cell
+        * Leaf IR Sensor
+* PCB - Power
+    * Plug in power connector, check LED turns ON
+        * Probe test points, 3V3, 5V, 6V
+    * Disconnect power connector and connect batteries
+        * Prove battery output
+        * Probe test points, 3V3, 5V, 6V
+    * Disconnect batteries and connect solar panels
+        * Probe solar panel output 
+        * Probe test points, 3V3, 5V, 6V
+* PCB - MCU & Antenna
+    * Program MCU using J-Link Debug Probe
+    * Provision the node, configure and add to sensor group
+* PCB - Analog
+    * Connect an analog sensor to the PCB
+    * Read data
+* PCB - I2C
+    * Connect I2C sensor
+    * Read data
+* PCB - Relay
+    * Probe relay pump pin, should be 0
+    * Toggle relay pin high
+    * Probe relay pump pin, should be 6V
+    * Connect the pump and do the same
 
