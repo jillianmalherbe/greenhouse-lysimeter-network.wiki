@@ -213,6 +213,19 @@ The nrf52832 does not have a native USB interface. The nrf52840 does. The choice
 
 Local nodes will send the data live to the client node (weather station) and the client will timestamp it. Also no need for external memory on the local nodes since data is being sent in real time.
 
+## PAR - Refurbished Quantum Sensor
+
+* Apogee Number: E804-SQ-214
+* [Quantum Sensor Manual](https://www.apogeeinstruments.com/content/SQ-214-224-manual.pdf)
+
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/par_wiring.PNG)
+
+* Two versions: One with three ground pins, one with two
+    * Four pin connector should suffice
+
+## Wind Sensor
+
+
 
 # PCB Traces and Vias
 
