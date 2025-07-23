@@ -239,6 +239,21 @@ Local nodes will send the data live to the client node (weather station) and the
 * Likely too noisy of an output (45–135 mV steps)
 * Need Amplifier [MCP602-I/SN](https://www.digikey.ca/en/products/detail/microchip-technology/MCP602-I-SN/305933?gad_source=1&gad_campaignid=20291741917&gbraid=0AAAAADrbLliecwKw-BPVh25j93Mfs-ZnP&gclid=Cj0KCQjwkILEBhDeARIsAL--pjwwm5QUvOGgp2B_Vq2PF3cQpl17TwpemF_Hf00SkcWhSObxp3JUp-gaAlL2EALw_wcB&gclsrc=aw.ds)
 
+# Op-Amp Calculations
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/op_amp.PNG)
+
+Want the gain to be:
+
+Gain = 3-0.1 / 135mV - 45mV = 32.2
+
+Choose resistor (R3):
+
+Gain = 1 + R1/R2
+
+Choose: R1 = 30kohm, R2 = 1kohm
+
+Gain = 21 ---> Output between 0.97 V and 2.9 V
+
 
 # PCB Traces and Vias
 
