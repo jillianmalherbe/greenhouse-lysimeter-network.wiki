@@ -255,6 +255,10 @@ Choose: R1 = 30kohm, R2 = 1kohm
 Gain = 21 ---> Output between 0.97 V and 2.9 V
 
 
+## Pyranometer
+
+
+
 # PCB Traces and Vias
 
 ## Power and GND
