@@ -257,6 +257,19 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
 
 ## Pyranometer
 
+* Differential Output
+* [SP-610-SS Downward-Looking Thermopile Pyranometer](https://www.apogeeinstruments.com/sp-610-ss-downward-looking-thermopile-pyranometer/#product-tab-information)
+* Self-powered
+* Output Range dependent on serial number (either between 0-70mV and 0-300mV)
+* Need amplifier [MCP602-I/SN](https://www.digikey.ca/en/products/detail/microchip-technology/MCP602-I-SN/305933?_gl=1*2rht92*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjwkILEBhDeARIsAL--pjwwm5QUvOGgp2B_Vq2PF3cQpl17TwpemF_Hf00SkcWhSObxp3JUp-gaAlL2EALw_wcB&gclsrc=aw.ds&gbraid=0AAAAADrbLliecwKw-BPVh25j93Mfs-ZnP) or high-resolution ADC [MCP3424-E/SL](https://www.digikey.ca/en/products/detail/microchip-technology/MCP3424-E-SL/1680890)
+
+
+## Pyrgeometer
+
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/pyrgeometer_wiring.PNG)
+
+* [SL-610-SS: Pyrgeometer Downward-Looking](https://www.apogeeinstruments.com/sl-610-ss-pyrgeometer-downward-looking/)
+* Self-powered
 
 
 # PCB Traces and Vias
