@@ -224,7 +224,20 @@ Local nodes will send the data live to the client node (weather station) and the
     * Four pin connector should suffice
 
 ## Wind Sensor
+* https://moderndevice.com/en-ca/products/wind-sensor
+* 5 pins total
+* 3 signal pins
+    * Output voltage
+    * Raw Voltage (before amplified)
+    * Temperature Output
+* Power: 5V
 
+## Root Temperature Sensor
+
+* [Amphenol Thermoresistor](https://www.mouser.ca/ProductDetail/Amphenol-Advanced-Sensors/JS8746B-0.15?qs=unwgFEO1A6tT7mR6QsGZKA%3D%3D)
+* Output will be less than 0.5V
+* Likely too noisy of an output (45–135 mV steps)
+* Need Amplifier [MCP602-I/SN](https://www.digikey.ca/en/products/detail/microchip-technology/MCP602-I-SN/305933?gad_source=1&gad_campaignid=20291741917&gbraid=0AAAAADrbLliecwKw-BPVh25j93Mfs-ZnP&gclid=Cj0KCQjwkILEBhDeARIsAL--pjwwm5QUvOGgp2B_Vq2PF3cQpl17TwpemF_Hf00SkcWhSObxp3JUp-gaAlL2EALw_wcB&gclsrc=aw.ds)
 
 
 # PCB Traces and Vias
