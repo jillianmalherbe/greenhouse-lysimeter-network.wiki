@@ -271,6 +271,18 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
 * [SL-610-SS: Pyrgeometer Downward-Looking](https://www.apogeeinstruments.com/sl-610-ss-pyrgeometer-downward-looking/)
 * Excitation Voltage of 2.5V is recommended.  Will use 3V3 since it's what's available on the PCB
 
+## I2C Sensors
+
+## Leaf IR Sensor
+
+* [M5Stack Unité de capteur de température NCIR](https://ca.robotshop.com/fr/products/m5stack-unite-capteur-temperature-ncir?srsltid=AfmBOorRxJ5OCYeYvcyTq0PTTCKVvlvZlzr8y2I596FYl7QfVy12ijM1a9w&gQT=2)
+* Power: 5V
+
+## Load Cell + Amplifier
+
+* [Sparkfun Tutorial](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all)
+* [Sparkfun LOAD CELL 5KG STRAIGHT BAR TAL22](https://www.digikey.ca/en/products/detail/sparkfun-electronics/14729/9555603?gad_source=1&gad_campaignid=20282404290&gbraid=0AAAAADrbLliDkTVxZ5fOOw_sQ2DoOhlfF&gclid=CjwKCAjwl_XBBhAUEiwAWK2hzj5gBSAM-TF7_shVt5zwknNcAGQg-Aw6r2RyCcFUTkxsr7JbUsIMaxoCtPwQAvD_BwE&gclsrc=aw.ds)
+* Not I2C
 
 # PCB Traces and Vias
 
