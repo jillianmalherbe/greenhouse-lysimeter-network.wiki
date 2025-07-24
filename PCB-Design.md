@@ -269,7 +269,7 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/pyrgeometer_wiring.PNG)
 
 * [SL-610-SS: Pyrgeometer Downward-Looking](https://www.apogeeinstruments.com/sl-610-ss-pyrgeometer-downward-looking/)
-* Self-powered
+* Excitation Voltage of 2.5V is recommended.  Will use 3V3 since it's what's available on the PCB
 
 
 # PCB Traces and Vias
