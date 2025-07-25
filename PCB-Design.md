@@ -271,6 +271,36 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
 * [SL-610-SS: Pyrgeometer Downward-Looking](https://www.apogeeinstruments.com/sl-610-ss-pyrgeometer-downward-looking/)
 * Excitation Voltage of 2.5V is recommended.  Will use 3V3 since it's what's available on the PCB
 
+
+# What to do about low voltage Analog Signals
+
+- PAR
+    - 4-20mA output signal
+    - change output resistor value to increase voltage output
+- Wind
+    - Voltage between 0-5V depending on wind speed
+- Root Temp
+    - Thermoresistor will be 10kohm at 25 degrees Celcius
+    - Choose 10kohm output resistor to get full range of temps
+- Pyranometer
+    - Output: 0-70mV
+    - Datasheet recommend input range of 0-80mV
+    - Might need comparator for this, differential signal
+- Pyrgeometer
+    - Two differential pair outputs:
+         - thermopile
+         - thermistor
+
+**Differential ADCs:**
+     - Need 3
+     - Pyranometer & Pyrgeometer
+
+**Amplifier:**
+    - One for root temp
+    - Maybe need one for PAR depending on what resistor is put at the output
+
+
+
 ## I2C Sensors
 
 ## Leaf IR Sensor
