@@ -277,6 +277,8 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
 - PAR
     - 4-20mA output signal
     - change output resistor value to increase voltage output
+    - If I choose 165ohm sensor, output range will be between 0.66 V – 3.3 V
+    - No amplifier needed
 - Wind
     - Voltage between 0-5V depending on wind speed
 - Root Temp
@@ -292,13 +294,14 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
          - thermistor
 
 **Differential ADCs:**
-     - Need 3
-     - Pyranometer & Pyrgeometer
+     - Need 2
+     - Pyranometer & Pyrgeometer Thermopile
+     - [ADS1115IDGSR](https://www.digikey.ca/en/products/detail/texas-instruments/ADS1115IDGSR/5142969?gad_source=1&gad_campaignid=17336435742&gbraid=0AAAAADrbLlhbu0faNHg5C4TbN96e1uLhO&gclid=CjwKCAjw1ozEBhAdEiwAn9qbzZptMRxeX7xNMxhYUCtFRR6zoMxboT3i7aRjxgdzq6tml16XpOSgshoCQyYQAvD_BwE&gclsrc=aw.ds)
+     - Can use Adafruit breakout board as reference: [Adafruit EVAL BOARD ADS1015 12-BIT ADC](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/1083/4990763?gad_source=1&gad_campaignid=20282404290&gbraid=0AAAAADrbLljJ8tTk6bqrvxgcB9ryTROoW&gclid=CjwKCAjwo4rCBhAbEiwAxhJlCf8kN_QmM31WfdPz26RECf6lKtoGQ3T-H5WaYMzRMl8nnBpAkFu5mxoCpsIQAvD_BwE&gclsrc=aw.ds)
 
 **Amplifier:**
     - One for root temp
-    - Maybe need one for PAR depending on what resistor is put at the output
-
+    - One for Pyrgeometer Thermistor
 
 
 ## I2C Sensors
@@ -313,6 +316,16 @@ Gain = 21 ---> Output between 0.97 V and 2.9 V
 * [Sparkfun Tutorial](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all)
 * [Sparkfun LOAD CELL 5KG STRAIGHT BAR TAL22](https://www.digikey.ca/en/products/detail/sparkfun-electronics/14729/9555603?gad_source=1&gad_campaignid=20282404290&gbraid=0AAAAADrbLliDkTVxZ5fOOw_sQ2DoOhlfF&gclid=CjwKCAjwl_XBBhAUEiwAWK2hzj5gBSAM-TF7_shVt5zwknNcAGQg-Aw6r2RyCcFUTkxsr7JbUsIMaxoCtPwQAvD_BwE&gclsrc=aw.ds)
 * Not I2C
+
+## Solar Battery Charger
+
+Using external breakout board for this purpose
+
+[BATT CHRGR SOLAR 3.7V 4.2V 1.5A](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4755/13231325?gad_source=1&gad_campaignid=20282404290&gbraid=0AAAAADrbLljAStqYAR__qw5EpvSTINO3K&gclid=Cj0KCQjwm93DBhD_ARIsADR_DjGPEhbaogfMMvT2O3Muh06TCzAN5vnjPrR0Az3hWM2T5K3Q7l0H674aAgrAEALw_wcB&gclsrc=aw.ds)
+
+![](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4845/MFG_1528_4755.jpg)
+
+
 
 # PCB Traces and Vias
 
