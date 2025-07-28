@@ -112,3 +112,25 @@ Ctrl-A Ctrl-X
 ```
 pip3 install adafruit-circuitpython-lps28
 ```
+
+# Radiometer
+```
+python3 read_radiometer_better.py
+```
+Output
+```
+Calibrated Shortwave Up: 5.47 Watts
+Calibrated Shortwave Down: -0.13 Watts
+Calibrated Longwave Up: 440.64 Watts
+Calibrated Longwave Down: 438.88 Watts
+Shortwave Net: 5.60 Watts
+Longwave Net: 1.76 Watts
+Total Net Radiation: 7.38 Watts
+ALbedo: -0.02 Watts
+Shortwave Up: 0.22 mV
+Shortwave Down: -0.00 mV
+Longwave Up: 0.20 mV
+Longwave Down: -0.01 mV
+Longwave Up Temperature: 23.30 degrees
+Longwave Down Temperature: 23.30 degrees
+```
