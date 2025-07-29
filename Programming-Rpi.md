@@ -114,6 +114,9 @@ pip3 install adafruit-circuitpython-lps28
 ```
 
 # Radiometer
+
+Radiometer device address is the default '1'.
+
 ```
 python3 read_radiometer.py
 ```
@@ -136,6 +139,8 @@ Longwave Down Temperature: 23.30 degrees
 ```
 
 # Quantum PAR (Modbus)
+
+Quantum PAR Device Address set to '5'.
 
 ```
 python3 read_quantum_par.py
