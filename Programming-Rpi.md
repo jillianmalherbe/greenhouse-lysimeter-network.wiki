@@ -47,6 +47,31 @@ Temperature: 20.2 *C
 Humidity: 45.8 %
 ```
 
+## Verifying Output of Humidity Sensor
+
+I placed the HOBO Humdity/Temp Sensor in the same area as the Adafruit sensors. At the same second these were the outputs
+
+Output of HOBO Sensor:
+```
+Temperature: 24.17
+RH (%): 68.701
+```
+
+Output of Adafruit SCD41:
+```
+CO2: 548 ppm
+Temperature: 23.7
+Humidity: 68.9%
+```
+
+Output of Adafruit LPS28:
+```
+Pressure: 1005.8 hPa
+Temperature: 23.9
+```
+
+
+
 # Load point cell
 
 [Load Cell Amplifier HX711 Breakout Hookup Guide](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all)
