@@ -115,7 +115,7 @@ pip3 install adafruit-circuitpython-lps28
 
 # Radiometer
 ```
-python3 read_radiometer_better.py
+python3 read_radiometer.py
 ```
 Output
 ```
@@ -133,4 +133,31 @@ Longwave Up: 0.20 mV
 Longwave Down: -0.01 mV
 Longwave Up Temperature: 23.30 degrees
 Longwave Down Temperature: 23.30 degrees
+```
+
+# Quantum PAR (Modbus)
+
+```
+python3 read_quantum_par.py
+```
+
+```
+(venv) leaf@leaf:~/greenhouse-lysimeter-network/rpi5/drivers/modbus $ python3 read_quantum_par.py 
+
+--- Reading data from SN-522 at /dev/ttyAMA0, Address 1 ---
+Calibrated Output: 15.53 u-mol m^-2 s^-1
+Detector: 0.19 mV
+Immersed Output: 19.41 u-mol m^-2 s^-1
+Solar Output: -2127312468312064.00 u-mol m^-2 s^-1
+------------------------------------
+Device Address: 1.0
+Model: '522.0'
+Serial Number: 1835.0
+Multiplier: 82.96060180664062
+Offset: 0.0
+Immersion Factor: 1.25
+Solar Multiplier: -2127312468312064.0
+Running Average: 1.0
+Heater Status: 1.0
+Serial port closed.
 ```
