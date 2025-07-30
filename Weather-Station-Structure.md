@@ -1,12 +1,12 @@
 Want to attach to ceiling fixture in the center of the greenhouse.
 
 Components to mount:
-    * Raspberry Pi 5 and Global PCB
-    * Radiation Shield with sensors inside
-    * Radiometer
-    * Spectrometer
-    * x2 Quantum PAR Sensor (Modbus)
-    * x2 Analog PAR Sensor
+* Raspberry Pi 5 and Global PCB
+* Radiation Shield with sensors inside
+* Radiometer
+* Spectrometer
+* x2 Quantum PAR Sensor (Modbus)
+* x2 Analog PAR Sensor
 
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/global_pcb.png)
 
