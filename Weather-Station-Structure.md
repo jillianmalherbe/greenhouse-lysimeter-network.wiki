@@ -35,7 +35,7 @@ Two Expensive Quantum PAR and two cheaper Analog PAR sensors
 
 This company "Spagnol" makes the two below.
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.spagnol.com%2Fen-us%2Fproducts%2Fsensors%2Fweather-station&psig=AOvVaw3Xy5_p950VEz1pFL7TRjpO&ust=1753992543209000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLCO_8Wx5Y4DFQAAAAAdAAAAABAj)
+![](https://www.spagnol.com/getattachment/da019cf5-7d05-4c51-be71-ad344afcf422/U-stazione-meteo-303002008.jpg.aspx)
 
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.spagnol.com%2Fen-us%2Fproducts%2Fsensors%2Fweather-station&psig=AOvVaw3Xy5_p950VEz1pFL7TRjpO&ust=1753992543209000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLCO_8Wx5Y4DFQAAAAAdAAAAABAr)
 
