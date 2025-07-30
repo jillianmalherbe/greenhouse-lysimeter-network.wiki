@@ -27,9 +27,9 @@ Two Expensive Quantum PAR and two cheaper Analog PAR sensors
 
 ### Outdoor weather stations look like this:
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.renkeer.com%2Fweather-station-spare-parts-accessories%2F&psig=AOvVaw14q7YLloNSy62der4UIo8R&ust=1753992330542000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKj-2OCw5Y4DFQAAAAAdAAAAABAt)
+![](https://www.renkeer.com/wp-content/uploads/2021/06/weather-station-and-sensors.jpg)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.niubol.com%2FAll-products%2Fmeteorological-station-equipment.html&psig=AOvVaw14q7YLloNSy62der4UIo8R&ust=1753992330542000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKj-2OCw5Y4DFQAAAAAdAAAAABA_)
+![](https://www.niubol.com/static/upload/image/20240330/1711789602717931.png)
 
 ### Greenhouse weather stations:
 
@@ -37,7 +37,11 @@ This company "Spagnol" makes the two below.
 
 ![](https://www.spagnol.com/getattachment/da019cf5-7d05-4c51-be71-ad344afcf422/U-stazione-meteo-303002008.jpg.aspx)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.spagnol.com%2Fen-us%2Fproducts%2Fsensors%2Fweather-station&psig=AOvVaw3Xy5_p950VEz1pFL7TRjpO&ust=1753992543209000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLCO_8Wx5Y4DFQAAAAAdAAAAABAr)
+![](https://www.spagnol.com/getattachment/7e3c74a3-e69e-4c3a-9c07-41a765e39e55/WS-Combi.jpg.aspx)
+
+Tripod Style:
+
+![](https://www.greenlifeindustry.com.au/static/uploads/images/2-wfykudbitnlw.jpg?autorotate=true&mode=max&upscale=true&width=297)
 
 # Mounting Equipment
 Radiometer comes with a pole to screw on the back.
