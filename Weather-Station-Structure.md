@@ -8,6 +8,10 @@ Components to mount:
 * x2 Quantum PAR Sensor (Modbus)
 * x2 Analog PAR Sensor
 
+Need access to two wall outlets:
+* One for PCB + Raspberry Pi 5 + Sensors
+* One for Spectrometer
+
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/global_pcb.png)
 
 # Location
