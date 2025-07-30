@@ -7,6 +7,7 @@ Components to mount:
 * Spectrometer
 * x2 Quantum PAR Sensor (Modbus)
 * x2 Analog PAR Sensor
+* Wind Sensor
 
 Need access to two wall outlets:
 * One for PCB + Raspberry Pi 5 + Sensors
