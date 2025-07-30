@@ -15,8 +15,8 @@ Components to mount:
 Spectrometer, Net Radiometer, Expensive + Cheap PAR sensor in the same location, at the same level 
 
 Two Expensive Quantum PAR and two cheaper Analog PAR sensors  
-    * Two positions because of structure shade 
-    * Two of each to calibrate cheaper sensors
+* Two positions because of structure shade 
+* Two of each to calibrate cheaper sensors
 
 # Physical Mounting Equipment
 
