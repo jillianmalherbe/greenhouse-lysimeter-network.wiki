@@ -79,14 +79,15 @@ Tutorial brings your through several examples. The solution for each example are
     * **One-shot:** The sensor stays idle until you trigger a measurement manually. You must set the ONE_SHOT bit each time you want a measurement.
 * Current code utilizes one-shot for taking measurements
 
-# Leaf IR Sensor - MLX90614
+## Leaf IR Sensor - MLX90614
 
 * Code stored in nrf52832/drivers/sensor-drivers
 * Need to create new sensor name for each sensor to identify address in overlay file
 * No bluetooth in this application, just sensor code
 * SDA = P0.26
 * SCL = P0.27
-
+* [Adafruit Library used as reference](https://github.com/adafruit/Adafruit-MLX90614-Library/tree/master)
+* [M5Stack MLX90614](https://ca.robotshop.com/fr/products/m5stack-unite-capteur-temperature-ncir?srsltid=AfmBOorRxJ5OCYeYvcyTq0PTTCKVvlvZlzr8y2I596FYl7QfVy12ijM1a9w&gQT=2)
 
 # Bluetooth
 
