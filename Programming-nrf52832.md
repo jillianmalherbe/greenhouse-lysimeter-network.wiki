@@ -84,6 +84,8 @@ Tutorial brings your through several examples. The solution for each example are
 * Code stored in nrf52832/drivers/sensor-drivers
 * Need to create new sensor name for each sensor to identify address in overlay file
 * No bluetooth in this application, just sensor code
+* SDA = P0.26
+* SCL = P0.27
 
 
 # Bluetooth
