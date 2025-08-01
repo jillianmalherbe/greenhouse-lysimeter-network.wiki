@@ -140,13 +140,31 @@ If you're able to flash the application onto the chip, that's already a great si
 
 "sensor_client_network" application requests data from other devices in the mesh network and output's it to the serial interface which is connected to the Raspberry Pi. The Raspberry Pi can parse this input. We just need to make sure that the Raspberry Pi is actually receiving the data.
 
-### Raspberry Pi 5
+### Testing communication with Raspberry Pi 5
 
 On the Raspberry Pi 5, open the terminal and activate the virtual environment "venv". Run this line:
 
 ```
-
+picocom -b 115200 /dev/ttyACM0
 ```
+
+I'm pretty sure this is the right serial port. Leave it
+
+Flash the nrf52832 chip again. You should see some sort of output on the Raspberry Pi terminal.
+
+If there's an output, it means we can communicate between the Raspberry Pi 5 and the nrf52832 chip. 
+
+
+### Testing Bluetooth on the chip
+
+Download "nRF Mesh" app from the Android or IOS Appstore. Create a network and click, "Provision Device".
+
+When flashing the nrf52832 chip, make sure to click the little icon that says "erase all and flash".
+
+On the app, you should see a device called "Mesh Sensor Observer".
+
+This means that the bluetooth (and printed antenna) on the chip and PCB is functional! 😄 
+
 
 
 
