@@ -90,12 +90,12 @@ Connect one of the two Apogee Modbus devices to one of the Modbus Connectors on 
 
 ![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/quantum_PAR_wiring.PNG)
 
-White Lead -> RS495_A
-Black Lead -> GND
-Green Lead -> GND
-Blue Lead -> RS485_B
-Red Lead -> 12V (on power supply)
-Clear Lead -> Disconnected
+* White Lead -> RS495_A
+* Black Lead -> GND
+* Green Lead -> GND
+* Blue Lead -> RS485_B
+* Red Lead -> 12V (on power supply)
+* Clear Lead -> Disconnected
 
 Grounds connecting to PCB should also be connected to ground on Power Supply.
 
