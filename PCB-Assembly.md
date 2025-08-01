@@ -33,3 +33,9 @@ Rpi Connector
 Not using Db-9 Connectors Anymore
 
 [Soldering DB9 Connectors](https://www.youtube.com/watch?v=pdMNdNQufe0)
+
+
+# Manufacturing and Assembly
+
+* End of this video was super helpful: [STM32 PCB Design - Complete Walkthrough - Altium Designer & JLCPCB - Phil's Lab #41](https://youtu.be/PMEpQZ90f34?si=vYfJz9oI_WQrxYTV)
+* In the future, try to choose components from JLC PCB Parts to avoid needing to find replacements when selecting components for assembly
