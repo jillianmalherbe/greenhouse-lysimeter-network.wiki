@@ -10,12 +10,14 @@ There are a couple components that JLC either didn't have or were not able to as
 
 Do not connect Raspberry Pi 5 yet. 
 
-Using a 12V power supply with barrel connector (rated for at least 3A). Plug the PCB into a wall outlet. The LED on the top right side of the PCB should turn ON. Unplug PCB (Power OFF).
+Using a 12V power supply with barrel connector (rated for at least 3A). Plug the PCB into a wall outlet. The LED on the top right side of the PCB should turn ON. 
 
 Using a multimeter, probe the following test points with respect to ground:
 * TP2: +12V
 * TP3: Ground
 * TP4: +5V
+
+Unplug PCB (Power OFF).
 
 ### 3-Connect Raspberry Pi 5
 
@@ -48,12 +50,38 @@ git fetch
 git pull
 ```
 
+Activate Virtual Environment. This is already on the Raspberry Pi 5 we're using but if another one is used in the future, a virtual environment would need to be created and the requirements in rpi5/requirements.txt would need to be installed.
+
+```
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+
 With the Raspberry Pi 5, we can run scripts to get data from:
 * I2C sensors
 * MODBUS sensors
 * Analog Sensors
 
-We need to test all of these.
+We need to test all of these interfaces with at least one sensor from each type.
+
+
+# I2C testing
+
+Connect and I2C sensor to one of the four, five-pin I2C connectors on the PCB (J8, J9, J10 or J11) No need to crimp, you can just use a breadboard and some jumpers for this test. Use one or both of these two sensors:
+* Adafruit LPS28 - measures pressure and temperature
+* Adafruit SCD41 - measures CO2, humidity and temperature
+
+Look at the Altium PCB File to determine the pinout for the connectors. Once wired, try to run one of the test scripts.
+
+```
+python3 rpi5/drivers/lps28.py             # LPS28 Sensor
+python3 rpi5/drivers/scd4x_simpletest.py  # SCD41 Sensor
+python3 rpi5/drivers/main.py              # Both
+```
+If data is outputted to the terminal, the I2C interface is functional!
+
+#
 
 
 
