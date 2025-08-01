@@ -1,12 +1,12 @@
-# Assembly
+# 1-Assembly
 
-### 1-Soldering
+### 1.1-Soldering
 
 There are a couple components that JLC either didn't have or were not able to assemble onto the PCB. These have been ordered separately and need to be soldered individually. These include:
 * Connector J2 [Digikey Link](https://www.digikey.ca/en/products/detail/sullins-connector-solutions/SBH11-PBPC-D20-ST-BK/1990068?_gl=1*emwwyw*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIhIzWiZGFiwMVSTYIBR0zkShUEAQYASABEgLxI_D_BwE&gclsrc=aw.ds)
 * Capacitor C39 [Digikey link](https://www.digikey.ca/en/products/detail/taiyo-yuden/HMK316B7105KLHT/5451930)
 
-### 2-Power PCB
+### 1.2-Power PCB
 
 Do not connect Raspberry Pi 5 yet. 
 
@@ -19,19 +19,19 @@ Using a multimeter, probe the following test points with respect to ground:
 
 Unplug PCB (Power OFF).
 
-### 3-Connect Raspberry Pi 5
+### 1.3-Connect Raspberry Pi 5
 
 The PCB and Raspberry Pi 5 should be OFF. Connect on side of the ribbon cable to the Raspberry Pi 5 header and the other side to the PCB. Plug in the power supply to the barrel connector on the PCB. The LED on the PCB and on the Raspberry Pi 5 should turn ON.
 
 
-### 4-Voltage Test
+### 1.4-Voltage Test
 
 Using a multimeter, probe the following test points with respect to ground
 * TP3: Ground
 * TP5: +3V3 (Mislabeled as +5V on silkscreen)
 
 
-# Programming Raspberry Pi 5
+# 2- Programming Raspberry Pi 5
 
 Plug in monitor, mouse and keyboard. 
 
@@ -66,7 +66,7 @@ With the Raspberry Pi 5, we can run scripts to get data from:
 We need to test all of these interfaces with at least one sensor from each type.
 
 
-# I2C Testing
+## 2.1- I2C Testing
 
 Connect and I2C sensor to one of the four, five-pin I2C connectors on the PCB (J8, J9, J10 or J11) No need to crimp, you can just use a breadboard and some jumpers for this test. Use one or both of these two sensors:
 * Adafruit LPS28 - measures pressure and temperature
@@ -82,7 +82,7 @@ python3 rpi5/drivers/main.py              # Both
 If data is outputted to the terminal, the I2C interface is functional! ✅ 
 
 
-# MODBUS Testing
+## 2.2 - MODBUS Testing
 
 Connect one of the two Apogee Modbus devices to one of the Modbus Connectors on the PCB (J13, J14, J15 or J16). The leads from the devices should be able to plug into a breadboard and you can use jumpers to connect them to the PCB connectors.
 
@@ -109,12 +109,14 @@ python3 rpi5/drivers/modbus/read_quantum_par.py
 If data is outputted to the terminal, the MODBUS interface is functional! ✅ 
 
 
-# Analog Sensor Interface
+## 2.3 - Analog Sensor Interface
 
 Ignore for now.
 
 
-# Bluetooth Chip testing
+# 3 - Bluetooth Chip testing
+
+## 3.1 - Setup
 
 Go through Exercise 1 of Nordic Dev Academy: [Exercise 1 – Installing nRF Connect SDK and VS Code](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/topic/exercise-1-1/)
 
@@ -122,7 +124,7 @@ You'll need to install VSCode and the nRF SDK (Software Development Kit).
 
 If you do this successfully, when you plug in the dev board to your computer through USB, the device will appear in the SDK "Devices" and it will show the board's serial number.
 
-## Programming nrf52832 on PCB
+## 3.2 - Programming nrf52832 on PCB
 
 The chip's on the PCBs do not have a USB interface so we're using a debug header (P1) also labelled 'Programming".
 
@@ -140,7 +142,7 @@ If you're able to flash the application onto the chip, that's already a great si
 
 "sensor_client_network" application requests data from other devices in the mesh network and output's it to the serial interface which is connected to the Raspberry Pi. The Raspberry Pi can parse this input. We just need to make sure that the Raspberry Pi is actually receiving the data.
 
-### Testing communication with Raspberry Pi 5
+## 3.3 - Testing Serial Communication with Raspberry Pi 5
 
 On the Raspberry Pi 5, open the terminal and activate the virtual environment "venv". Run this line:
 
@@ -155,7 +157,7 @@ Flash the nrf52832 chip again. You should see some sort of output on the Raspber
 If there's an output, it means we can communicate between the Raspberry Pi 5 and the nrf52832 chip. 
 
 
-### Testing Bluetooth on the chip
+## 3.4 - Testing Bluetooth on the chip
 
 Download "nRF Mesh" app from the Android or IOS Appstore. Create a network and click, "Provision Device".
 
