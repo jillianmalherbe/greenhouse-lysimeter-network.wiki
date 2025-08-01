@@ -109,5 +109,26 @@ python3 rpi5/drivers/modbus/read_quantum_par.py
 If data is outputted to the terminal, the MODBUS interface is functional! ✅ 
 
 
-# 
+# Analog Sensor Interface
+
+Ignore for now.
+
+
+# Bluetooth Chip testing
+
+Go through Exercise 1 of Nordic Dev Academy: [Exercise 1 – Installing nRF Connect SDK and VS Code](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/topic/exercise-1-1/)
+
+You'll need to install VSCode and the nRF SDK (Software Development Kit). 
+
+If you do this successfully, when you plug in the dev board to your computer through USB, the device will appear in the SDK "Devices" and it will show the board's serial number.
+
+## Programming nrf52832 on PCB
+
+The chip's on the PCBs do not have a USB interface so we're using a debug header (P1) also labelled 'Programming".
+
+We need to use this J-LINK probe: [Segger J-LINK Probe](https://www.digikey.ca/en/products/detail/segger-microcontroller-systems/8-08-91/7387472). This allow you to program the chip the same way you would for the dev boards. Connect the ribbon cable on the probe to the PCB (making sure that the polarity is correct). Connect the other side of the probe to a USB-C to USB-A and connect to your laptop. The device should appear in the SDK's "Devices" but this time, the ID will not be a serial number.
+
+Click the application you wish to flash (opened from the repository). Click "Build" and wait until it is finished. Choose the device you would like to flash, click "flash". Wait
+
+
 
