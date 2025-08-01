@@ -1,12 +1,12 @@
-# 1-Assembly
+# 1 - Assembly 😈 
 
-### 1.1-Soldering
+### 1.1 - Soldering
 
 There are a couple components that JLC either didn't have or were not able to assemble onto the PCB. These have been ordered separately and need to be soldered individually. These include:
 * Connector J2 [Digikey Link](https://www.digikey.ca/en/products/detail/sullins-connector-solutions/SBH11-PBPC-D20-ST-BK/1990068?_gl=1*emwwyw*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIhIzWiZGFiwMVSTYIBR0zkShUEAQYASABEgLxI_D_BwE&gclsrc=aw.ds)
 * Capacitor C39 [Digikey link](https://www.digikey.ca/en/products/detail/taiyo-yuden/HMK316B7105KLHT/5451930)
 
-### 1.2-Power PCB
+### 1.2 - Power PCB
 
 Do not connect Raspberry Pi 5 yet. 
 
@@ -19,19 +19,19 @@ Using a multimeter, probe the following test points with respect to ground:
 
 Unplug PCB (Power OFF).
 
-### 1.3-Connect Raspberry Pi 5
+### 1.3 - Connect Raspberry Pi 5
 
 The PCB and Raspberry Pi 5 should be OFF. Connect on side of the ribbon cable to the Raspberry Pi 5 header and the other side to the PCB. Plug in the power supply to the barrel connector on the PCB. The LED on the PCB and on the Raspberry Pi 5 should turn ON.
 
 
-### 1.4-Voltage Test
+### 1.4 - Voltage Test
 
 Using a multimeter, probe the following test points with respect to ground
 * TP3: Ground
 * TP5: +3V3 (Mislabeled as +5V on silkscreen)
 
 
-# 2- Programming Raspberry Pi 5
+# 2 - Programming Raspberry Pi 5 😎 
 
 Plug in monitor, mouse and keyboard. 
 
@@ -66,7 +66,7 @@ With the Raspberry Pi 5, we can run scripts to get data from:
 We need to test all of these interfaces with at least one sensor from each type.
 
 
-## 2.1- I2C Testing
+## 2.1 - I2C Testing
 
 Connect and I2C sensor to one of the four, five-pin I2C connectors on the PCB (J8, J9, J10 or J11) No need to crimp, you can just use a breadboard and some jumpers for this test. Use one or both of these two sensors:
 * Adafruit LPS28 - measures pressure and temperature
@@ -114,7 +114,7 @@ If data is outputted to the terminal, the MODBUS interface is functional! ✅
 Ignore for now.
 
 
-# 3 - Bluetooth Chip testing
+# 3 - nRF52832 Bluetooth Chip Testing 🤓 
 
 ## 3.1 - Setup
 
