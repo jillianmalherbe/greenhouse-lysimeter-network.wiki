@@ -66,7 +66,7 @@ With the Raspberry Pi 5, we can run scripts to get data from:
 We need to test all of these interfaces with at least one sensor from each type.
 
 
-# I2C testing
+# I2C Testing
 
 Connect and I2C sensor to one of the four, five-pin I2C connectors on the PCB (J8, J9, J10 or J11) No need to crimp, you can just use a breadboard and some jumpers for this test. Use one or both of these two sensors:
 * Adafruit LPS28 - measures pressure and temperature
@@ -79,9 +79,35 @@ python3 rpi5/drivers/lps28.py             # LPS28 Sensor
 python3 rpi5/drivers/scd4x_simpletest.py  # SCD41 Sensor
 python3 rpi5/drivers/main.py              # Both
 ```
-If data is outputted to the terminal, the I2C interface is functional!
-
-#
+If data is outputted to the terminal, the I2C interface is functional! ✅ 
 
 
+# MODBUS Testing
+
+Connect one of the two Apogee Modbus devices to one of the Modbus Connectors on the PCB (J13, J14, J15 or J16). The leads from the devices should be able to plug into a breadboard and you can use jumpers to connect them to the PCB connectors.
+
+[SQ-522-SS Modbus Digital Output Full-spectrum Quantum Sensor](https://www.apogeeinstruments.com/sq-522-ss-modbus-digital-output-full-spectrum-quantum-sensor/)
+
+![](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/quantum_PAR_wiring.PNG)
+
+White Lead -> RS495_A
+Black Lead -> GND
+Green Lead -> GND
+Blue Lead -> RS485_B
+Red Lead -> 12V (on power supply)
+Clear Lead -> Disconnected
+
+Grounds connecting to PCB should also be connected to ground on Power Supply.
+
+Power ON Power Supply to 12V. Stop current at 0.1A
+
+Run the following test script:
+```
+python3 rpi5/drivers/modbus/read_quantum_par.py
+```
+
+If data is outputted to the terminal, the MODBUS interface is functional! ✅ 
+
+
+# 
 
