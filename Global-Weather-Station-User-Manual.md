@@ -128,7 +128,26 @@ The chip's on the PCBs do not have a USB interface so we're using a debug header
 
 We need to use this J-LINK probe: [Segger J-LINK Probe](https://www.digikey.ca/en/products/detail/segger-microcontroller-systems/8-08-91/7387472). This allow you to program the chip the same way you would for the dev boards. Connect the ribbon cable on the probe to the PCB (making sure that the polarity is correct). Connect the other side of the probe to a USB-C to USB-A and connect to your laptop. The device should appear in the SDK's "Devices" but this time, the ID will not be a serial number.
 
+Code for the chip's are stored in "Applications". To open an application from the repository, click the '+' next to applications and navigate to where the repository "greenhouse-lysimeter-network" was cloned.
+
+```
+greenhouse-lysimerter-network/nrf52832/drivers/sensor_client_network
+```
+
 Click the application you wish to flash (opened from the repository). Click "Build" and wait until it is finished. Choose the device you would like to flash, click "flash". Wait
+
+If you're able to flash the application onto the chip, that's already a great sign. 😺 
+
+"sensor_client_network" application requests data from other devices in the mesh network and output's it to the serial interface which is connected to the Raspberry Pi. The Raspberry Pi can parse this input. We just need to make sure that the Raspberry Pi is actually receiving the data.
+
+### Raspberry Pi 5
+
+On the Raspberry Pi 5, open the terminal and activate the virtual environment "venv". Run this line:
+
+```
+
+```
+
 
 
 
