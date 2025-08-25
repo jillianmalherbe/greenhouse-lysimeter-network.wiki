@@ -7,12 +7,16 @@
 * Test Global PCB with dev board sensor servers
     * Build the foundation for the AWS upload
     * Write documentation
-* Write sensor code for the local PCBs
-    * Wind Sensor (analog)
-    * Root Temp (analog)
-    * Pyranometer (analog)
-    * Pyrgeometer
-    * 
+* Write sensor code for the local PCB
+    * Par Sensor (Analog Pin)
+    * Wind Sensor (Analog Pin x2)
+    * Root Temp (Analog Pin)
+    * Pyranometer (Differential ADC)
+    * Pyrgeometer (Differential ADC)
+    * IR Sensor (I2C)
+    * Air Temp and Humidity (I2C)
+    * Load Cell (GPIO Data Pins)
+* Adapt Sensor Server Code for all sensors
 
 ### Less important
 
