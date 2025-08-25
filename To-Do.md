@@ -8,7 +8,7 @@
     * Build the foundation for the AWS upload
     * Write documentation
 * Write sensor code for the local PCB
-    * Par Sensor (Analog Pin)
+    * PAR Sensor (Analog Pin)
     * Wind Sensor (Analog Pin x2)
     * Root Temp (Analog Pin)
     * Pyranometer (Differential ADC)
