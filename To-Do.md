@@ -1,16 +1,19 @@
-## Things that can be done now:
+## Things to do this week
+    
+* Test Global PCB
+    * Solder J2 and the missing capacitor
+    * Go through test plan
+    * Update documentation
+* Test Global PCB with dev board sensor servers
+    * Build the foundation for the AWS upload
+    * Write documentation
+* Write sensor code for the local PCBs
+    * Wind Sensor (analog)
+    * Root Temp (analog)
+    * Pyranometer (analog)
+    * Pyrgeometer
+    * 
 
-- [x] Global PCB
-    - [x] Make changes to global PCB
-    - [x] Meet with Professor Pahlevani
-    - [ ] Order Prototype of PCBs for testing
-- [ ] Design structure for all global instruments
-- [ ] Upload code for both sensors: CO2 & Pressure to github
+### Less important
 
-## Later:
-
-- [ ] Test J-Link debugger probe
-- [ ] Aspirated Radiation Shield
-    - [ ] Print parts using PETG
-    - [ ] Assemble the system
-- [ ] Try Spectrometer code for photon conversion using irradiance data
+* Design and build structure for all global instruments
