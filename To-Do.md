@@ -13,7 +13,7 @@
     * Root Temp (Analog Pin)
     * Pyranometer (Differential ADC)
     * Pyrgeometer (Differential ADC)
-    * IR Sensor (I2C)
+    * ~~Leaf IR Sensor (I2C)~~
     * Air Temp and Humidity (I2C)
     * Load Cell (GPIO Data Pins)
 * Adapt Sensor Server Code for all sensors
