@@ -89,6 +89,11 @@ Tutorial brings your through several examples. The solution for each example are
 * [Adafruit Library used as reference](https://github.com/adafruit/Adafruit-MLX90614-Library/tree/master)
 * [M5Stack MLX90614](https://ca.robotshop.com/fr/products/m5stack-unite-capteur-temperature-ncir?srsltid=AfmBOorRxJ5OCYeYvcyTq0PTTCKVvlvZlzr8y2I596FYl7QfVy12ijM1a9w&gQT=2)
 
+## SAADC Sensor Inputs
+
+* [Nordic Dev Academy Tutorial](https://academy.nordicsemi.com/courses/nrf-connect-sdk-intermediate/lessons/lesson-6-analog-to-digital-converter-adc/topic/exercise-1-interfacing-with-adc-using-zephyr-api/)
+
+
 # Bluetooth
 
 [Nordic DevAcademy Bluetooth Low Energy Fundamentals](https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/lessons/lesson-1-bluetooth-low-energy-introduction/)
