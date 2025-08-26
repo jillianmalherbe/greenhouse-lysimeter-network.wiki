@@ -93,6 +93,10 @@ Tutorial brings your through several examples. The solution for each example are
 
 * [Nordic Dev Academy Tutorial](https://academy.nordicsemi.com/courses/nrf-connect-sdk-intermediate/lessons/lesson-6-analog-to-digital-converter-adc/topic/exercise-1-interfacing-with-adc-using-zephyr-api/)
 
+## I2C Temperature and Humidity Sensor
+
+* [Link to product](https://www.mouser.ca/ProductDetail/DFRobot/SEN0546?qs=Jm2GQyTW%2FbiSGx3%252BkXPsbg%3D%3D&mgh=1&utm_id=17633666059&utm_source=google&utm_medium=cpc&utm_marketing_tactic=amercorp&gad_source=1&gad_campaignid=17632709511&gbraid=0AAAAADn_wf2UfqhSI2jkyOiEAfoEhM7tE&gclid=Cj0KCQjwxJvBBhDuARIsAGUgNfgHWkcFI5Oc8iZr2_OYJj8IsrClMizjVBwNQ6ssGB4wVAo9yqgqp4QaAsDnEALw_wcB)
+* [Sensor Wiki](https://wiki.dfrobot.com/SKU_SEN0546_I2C_Temperature_and_Humidity_Sensor_Stainless_Steel_Shell)
 
 # Bluetooth
 
