@@ -12,3 +12,15 @@
 * As a work-around, I clipped the feedback pin on U3 and attached two resistors.
     * Should be R2=3kohm, R1=1kohm
     * I only had R2=3.3kohm, R1 = 1.2kohm. This brings the voltage to 4.7V
+
+# Global PCB Edits for V2
+
+### Wind Sensor
+
+* Wind Sensor has three outputs ranging from 0-VCC (VCC=5V)
+    * V1 only has one output going to the ADC
+* ADC is being powered at 
+
+### Capacitor C39
+
+* Footprint is low density but should be mid density
