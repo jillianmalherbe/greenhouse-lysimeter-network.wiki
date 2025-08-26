@@ -1,3 +1,11 @@
 # ADC
 
 [Autodesk Instructables Tutorial: ADC MCP3008 (Raspberry Pi)](https://www.instructables.com/ADC-MCP3008-Raspberry-Pi/)
+
+# 12V -> 5V Buck Converter
+
+* The wrong chip for U3 was soldered on during assembly.
+    * This chip was soldered on: [LM2576WU-TR](https://www.digikey.ca/en/products/detail/microchip-technology/LM2576WU-TR/1027692)
+    * When it should be this: [LM2575-5.0WU-TR](https://www.digikey.ca/en/products/detail/microchip-technology/LM2575-5.0WU-TR/16679461?gclsrc=aw.ds&gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLlif6Wunp1rRkT-N4orNwqU9v&gclid=CjwKCAjwtrXFBhBiEiwAEKen18ryN84usJTpig6gMAYV2VW0eX5-A104v_CUqZBvZjU0y2qKm4DJDBoCinAQAvD_BwE)
+* One requires resistors on the feedback pin to adjust the voltage to 5V, the other has a fixed voltage of 5V.
+* If this PCB is ordered again, we simply need to choose the correct chip.
