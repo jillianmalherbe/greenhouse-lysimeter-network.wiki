@@ -9,3 +9,6 @@
     * When it should be this: [LM2575-5.0WU-TR](https://www.digikey.ca/en/products/detail/microchip-technology/LM2575-5.0WU-TR/16679461?gclsrc=aw.ds&gad_source=1&gad_campaignid=17336435733&gbraid=0AAAAADrbLlif6Wunp1rRkT-N4orNwqU9v&gclid=CjwKCAjwtrXFBhBiEiwAEKen18ryN84usJTpig6gMAYV2VW0eX5-A104v_CUqZBvZjU0y2qKm4DJDBoCinAQAvD_BwE)
 * One requires resistors on the feedback pin to adjust the voltage to 5V, the other has a fixed voltage of 5V.
 * If this PCB is ordered again, we simply need to choose the correct chip.
+* As a work-around, I clipped the feedback pin on U3 and attached two resistors.
+    * Should be R2=3kohm, R1=1kohm
+    * I only had R2=3.3kohm, R1 = 1.2kohm. This brings the voltage to 4.7V
