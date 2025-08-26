@@ -13,6 +13,8 @@
     * Should be R2=3kohm, R1=1kohm
     * I only had R2=3.3kohm, R1 = 1.2kohm. This brings the voltage to 4.7V
 
+vout = 1.23(1+R2/R1)
+
 # Global PCB Edits for V2
 
 ### Wind Sensor
