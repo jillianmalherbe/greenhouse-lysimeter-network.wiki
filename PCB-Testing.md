@@ -15,6 +15,9 @@
 
 vout = 1.23(1+R2/R1)
 
+* AT R2=3.9kohm, R1=1.2kohm, V=5.26V
+* At R2=18kohm, R1=5.6kohm, V=5.2V
+
 # Global PCB Edits for V2
 
 ### Wind Sensor
