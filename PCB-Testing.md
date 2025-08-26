@@ -25,6 +25,13 @@ This buck converter can only supply 1A at 5V. A new chip needs to be selected in
 * Can be programmed and shows up as a device to be provisioned in the app.
 * The probe plugs in upside down - with the square indicator on the bottom closest to the PROGRAMMING silkscreen.
 
+
+# Plugging in Raspberry Pi
+
+* Raspberry Pi turns off when 3V3 is plugged in because of the discharged capacitors
+* I added a 46ohm resistor and it did not turn off
+
+
 # Global PCB Edits for V2
 
 ### Wind Sensor
