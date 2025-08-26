@@ -20,6 +20,11 @@ vout = 1.23(1+R2/R1)
 
 This buck converter can only supply 1A at 5V. A new chip needs to be selected in the second revision.
 
+# Bluetooth Chip (nrf52832)
+
+* Can be programmed and shows up as a device to be provisioned in the app.
+* The probe plugs in upside down - with the square indicator on the bottom closest to the PROGRAMMING silkscreen.
+
 # Global PCB Edits for V2
 
 ### Wind Sensor
