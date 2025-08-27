@@ -26,10 +26,11 @@ This buck converter can only supply 1A at 5V. A new chip needs to be selected in
 * The probe plugs in upside down - with the square indicator on the bottom closest to the PROGRAMMING silkscreen.
 
 
-# Plugging in Raspberry Pi
+# Connecting the Raspberry Pi
 
 * Raspberry Pi turns off when 3V3 is plugged in because of the discharged capacitors
-* I added a 46ohm resistor and it did not turn off
+    * I added a 46ohm resistor and it did not turn off 
+* If the 5V and 3V3 rails are wired to the Pi before it's plugged in, it can boot properly
 
 
 # Global PCB Edits for V2
