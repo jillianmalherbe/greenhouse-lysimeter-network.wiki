@@ -25,6 +25,8 @@ This buck converter can only supply 1A at 5V. A new chip needs to be selected in
 * Can be programmed and shows up as a device to be provisioned in the app.
 * The probe plugs in upside down - with the square indicator on the bottom closest to the PROGRAMMING silkscreen.
 
+* Can send data to Raspberry Pi
+
 
 # Connecting the Raspberry Pi
 
