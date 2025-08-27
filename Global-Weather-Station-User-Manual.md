@@ -156,6 +156,7 @@ Flash the nrf52832 chip again. You should see some sort of output on the Raspber
 
 If there's an output, it means we can communicate between the Raspberry Pi 5 and the nrf52832 chip. 
 
+Tested on V1 and it works!
 
 ## 3.4 - Testing Bluetooth on the chip
 
@@ -166,6 +167,8 @@ When flashing the nrf52832 chip, make sure to click the little icon that says "e
 On the app, you should see a device called "Mesh Sensor Observer".
 
 This means that the bluetooth (and printed antenna) on the chip and PCB is functional! 😄 
+
+Tested on V1 and this also works! The device can be provisioned.
 
 
 
