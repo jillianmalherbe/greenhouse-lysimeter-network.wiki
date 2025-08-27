@@ -81,6 +81,7 @@ python3 rpi5/drivers/main.py              # Both
 ```
 If data is outputted to the terminal, the I2C interface is functional! ✅ 
 
+I2C bus tested on V1, works perfect
 
 ## 2.2 - MODBUS Testing
 
