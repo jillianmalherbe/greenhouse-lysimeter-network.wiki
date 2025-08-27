@@ -109,6 +109,32 @@ python3 rpi5/drivers/modbus/read_quantum_par.py
 
 If data is outputted to the terminal, the MODBUS interface is functional! ✅ 
 
+### Troubleshooting
+
+If /dev/AMA0 is not showing up when this command is run:
+```
+ls -l /dev/ttyA*
+```
+You might need to do these steps:
+
+Firmare Update
+```
+sudo apt update
+sudo apt full-upgrade
+sudo rpi-update # This is for firmware, use with caution and only if apt full-upgrade doesn't solve it. It pulls unstable firmware.
+sudo reboot
+```
+Add this line to the end of the config file
+```
+sudo nano /boot/firmware/config.txt
+dtoverlay=uart0-pi5
+```
+
+Configure Serial Port
+```
+sudo raspi-config
+```
+Click "No" and then 'Yes' and then reboot.
 
 ## 2.3 - Analog Sensor Interface
 
