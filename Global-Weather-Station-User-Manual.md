@@ -138,7 +138,13 @@ Click "No" and then 'Yes' and then reboot.
 
 ## 2.3 - Analog Sensor Interface
 
-Ignore for now.
+[Adafruit Tutorial](https://learn.adafruit.com/mcp3008-spi-adc/python-circuitpython)
+
+```
+# activate virtual environment
+pip install adafruit-circuitpython-mcp3xxx
+```
+
 
 
 # 3 - nRF52832 Bluetooth Chip Testing 🤓 
