@@ -35,6 +35,12 @@ This buck converter can only supply 1A at 5V. A new chip needs to be selected in
 * If the 5V and 3V3 rails are wired to the Pi before it's plugged in, it can boot properly
 
 
+# RS485 Transceiver
+
+Works with RS485 CAN HAT. Even when connected through GPIOs
+
+When connected to the PCB through MODBUS connectors, does not work.SP3485EN-L
+
 # Global PCB Edits for V2
 
 ### Wind Sensor
