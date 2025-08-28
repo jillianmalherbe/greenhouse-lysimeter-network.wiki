@@ -18,6 +18,12 @@
     * Load Cell (GPIO Data Pins)
 * Adapt Sensor Server Code for all sensors
 
+Documentation:
+
+* Upload PCB files to github
+* Build directory for github wiki notes
+
+
 ### Less important
 
 * Design and build structure for all global instruments
