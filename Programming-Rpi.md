@@ -191,3 +191,17 @@ Running Average: 1.0
 Heater Status: 1.0
 Serial port closed.
 ```
+
+# ADC (MCP3008)
+```
+python3 mcp3008.py
+```
+
+## Refurbished PAR Sensor
+
+Outputs up to 12V in the light.
+
+The ADC when powered at 3V3, can only measure up to 3V3. If powered at 5V, can measure up to 5V.
+
+I put a 150K resistor in series with the analog output, this decreased the max output of 12V to 0.771V.
+
