@@ -152,7 +152,7 @@ Run Script
 ```
 python3 mcp3008.py
 ```
-
+This works with the V1 board ✅ 
 
 # 3 - nRF52832 Bluetooth Chip Testing 🤓 
 
