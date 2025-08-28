@@ -144,7 +144,14 @@ Click "No" and then 'Yes' and then reboot.
 # activate virtual environment
 pip install adafruit-circuitpython-mcp3xxx
 ```
-
+Configure SPI Interface
+```
+sudo raspi-config
+```
+Run Script
+```
+python3 mcp3008.py
+```
 
 
 # 3 - nRF52832 Bluetooth Chip Testing 🤓 
