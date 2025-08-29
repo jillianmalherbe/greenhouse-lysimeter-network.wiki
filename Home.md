@@ -27,8 +27,8 @@ There is already a lot of code written for Raspberry Pi and nrf52832 and info fo
 
 For the nrf52832 code, there are many applications in the repository from various testing. The important ones are:
 * **sensor_client_network**: Meant to be flashed on the global PCB. Requests and collects data from the local nodes.
-* sensor_server_lps28: Meant to be flashed on the local PCBs. Collects data from the local sensors (so far only the pressure sensor lps28) and sends it to the bluetooth server.
-* sensor_drivers: Doesn't have the code for bluetooth but does have some drivers for the Leaf IR sensor (MLX90614) and has code to get readings from the analog pins. These need to be integrated with the sensor_server application
+* **sensor_server_lps28**: Meant to be flashed on the local PCBs. Collects data from the local sensors (so far only the pressure sensor lps28) and sends it to the bluetooth server.
+* **sensor_drivers**: Doesn't have the code for bluetooth but does have some drivers for the Leaf IR sensor (MLX90614) and has code to get readings from the analog pins. These need to be integrated with the sensor_server application
 
 I recommend doing the Nordic DevAcademy Courses. Start with the Fundamentals course and then the Bluetooth one. [Nordic DevAcademy](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/lessons/lesson-1-nrf-connect-sdk-introduction/topic/exercise-1-1/)
 
