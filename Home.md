@@ -55,8 +55,10 @@ Additional more specific test notes can be found here: [PCB Testing](https://git
 
 Resources on PCB/Connector Assembly can be found here: [PCB-Assembly](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/wiki/PCB-Assembly)
 
+![alt](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/blob/main/images/pcb_test.jpg?raw=true)
 
 This was written by Jillian Malherbe 
+
 Feel free to contact me at jillmalherbe4@gmail.com if you have any questions.
 
 
