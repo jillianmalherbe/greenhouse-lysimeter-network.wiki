@@ -1,4 +1,6 @@
-Welcome to the greenhouse-lysimeter-network wiki!
+Welcome to the greenhouse-lysimeter-network wiki! 🎉 😸 
+
+Here's a little directory for the wiki and some brief notes. Good luck with the project!
 
 # Sensors
 
@@ -54,7 +56,8 @@ Additional more specific test notes can be found here: [PCB Testing](https://git
 Resources on PCB/Connector Assembly can be found here: [PCB-Assembly](https://github.com/jillianmalherbe/greenhouse-lysimeter-network/wiki/PCB-Assembly)
 
 
-
+This was written by Jillian Malherbe 
+Feel free to contact me at jillmalherbe4@gmail.com if you have any questions.
 
 
 
