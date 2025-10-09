@@ -15,9 +15,9 @@ Output is not regulated exactly to 3.7V, but is rather between 3V and 4.4V. Chec
 TP5 is reading at 4.3V (same as the 3.7V rail TP2)
 
 **7V rail**
-TP4 is reading at 0.5V 
+TP4 is reading at 0.5V and U4 is very hot, move away from the batteries
 
 **Missing Capacitors**
 C54, C42, C36?, C20, C23
 
-look into the thermistor to order
+look into the thermistor to order, add an off switch to charging batteries and the power supply to the rest of the circuit. 
